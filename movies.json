@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T18:45:47.566Z",
-  "count": 176,
+  "generatedAt": "2026-11-29T19:05:57.490Z",
+  "count": 175,
   "movies": [
     {
       "id": 1137888,
@@ -289,18 +289,6 @@
       "studioStr": null,
       "prestige": false,
       "imdbId": null
-    },
-    {
-      "id": 934372,
-      "title": "Any Other Night",
-      "releaseDate": "2026-12-31",
-      "poster": null,
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Michiel ten Horn",
-      "studioStr": "Lithium Studios / One Two Films",
-      "prestige": false,
-      "imdbId": "tt14658038"
     },
     {
       "id": 1619903,
@@ -1050,7 +1038,7 @@
       "id": 1523140,
       "title": "Man of Tomorrow",
       "releaseDate": "2027-07-09",
-      "poster": "https://image.tmdb.org/t/p/w92/ddGvmGaA2HSIEL9uqVCKcTMBQBE.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/tYLgfKk3cEk7LskgxWyW37Nty01.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "James Gunn",
@@ -1119,18 +1107,6 @@
       "imdbId": "tt41857193"
     },
     {
-      "id": 1707175,
-      "title": "War Machine: A New Troublemakers",
-      "releaseDate": "2027-08-02",
-      "poster": null,
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Michael Jackson",
-      "studioStr": "Universal Studios",
-      "prestige": true,
-      "imdbId": "tt40502780"
-    },
-    {
       "id": 1477483,
       "title": "Snoop",
       "releaseDate": "2027-08-06",
@@ -1165,18 +1141,6 @@
       "studioStr": "Point Grey Pictures / Paramount Pictures",
       "prestige": true,
       "imdbId": "tt31512072"
-    },
-    {
-      "id": 656618,
-      "title": "High in the Clouds",
-      "releaseDate": "2027-08-19",
-      "poster": "https://image.tmdb.org/t/p/w92/4ciGq6LMflg2AkmUxx5XAMmg8FN.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Toby Genkel",
-      "studioStr": "Gaumont / Gaumont Animation",
-      "prestige": true,
-      "imdbId": "tt1458167"
     },
     {
       "id": 1263022,
@@ -1297,6 +1261,18 @@
       "studioStr": "United Artists / Hungry Bull Productions",
       "prestige": true,
       "imdbId": "tt49657624"
+    },
+    {
+      "id": 656618,
+      "title": "High in the Clouds",
+      "releaseDate": "2027-10-07",
+      "poster": "https://image.tmdb.org/t/p/w92/4ciGq6LMflg2AkmUxx5XAMmg8FN.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Toby Genkel",
+      "studioStr": "Gaumont / Gaumont Animation",
+      "prestige": true,
+      "imdbId": "tt1458167"
     },
     {
       "id": 1755624,
@@ -2065,6 +2041,18 @@
       "studioStr": "Paramount Pictures / Original Film",
       "prestige": true,
       "imdbId": "tt39085480"
+    },
+    {
+      "id": 1852171,
+      "title": "The Super Mario Odyssey Movie",
+      "releaseDate": "2029-04-04",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": null,
+      "studioStr": "Illumination / Universal Pictures",
+      "prestige": true,
+      "imdbId": null
     },
     {
       "id": 1380804,
