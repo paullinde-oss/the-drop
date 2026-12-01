@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T19:05:57.490Z",
-  "count": 175,
+  "generatedAt": "2026-12-01T00:00:16.452Z",
+  "count": 178,
   "movies": [
     {
       "id": 1137888,
@@ -117,7 +117,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Andy Morahan, David Austin",
+      "directorStr": "David Austin, Andrew Morahan",
       "studioStr": "Mercury Studios / George Michael Entertainment",
       "prestige": true,
       "imdbId": "tt40564737"
@@ -157,6 +157,18 @@
       "studioStr": "Amazon MGM Studios",
       "prestige": true,
       "imdbId": "tt47906552"
+    },
+    {
+      "id": 1584720,
+      "title": "Recep Ivedik 8: On Tab",
+      "releaseDate": "2026-12-11",
+      "poster": "https://image.tmdb.org/t/p/w92/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "format": "digital",
+      "reRelease": false,
+      "directorStr": "Togan Gökbakar",
+      "studioStr": "Çamaşırhane Film",
+      "prestige": false,
+      "imdbId": null
     },
     {
       "id": 1566920,
@@ -279,18 +291,6 @@
       "imdbId": "tt30093348"
     },
     {
-      "id": 1711927,
-      "title": "New Year’s Eve Concert with Berliner Philharmoniker",
-      "releaseDate": "2026-12-31",
-      "poster": "https://image.tmdb.org/t/p/w92/tfYidkyEKTIiVsvQIEnL4CZyOCv.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Kirill Petrenko",
-      "studioStr": null,
-      "prestige": false,
-      "imdbId": null
-    },
-    {
       "id": 1619903,
       "title": "The Unicorn That Said No",
       "releaseDate": "2027-01-01",
@@ -318,7 +318,7 @@
       "id": 1440769,
       "title": "The Beekeeper 2",
       "releaseDate": "2027-01-15",
-      "poster": "https://image.tmdb.org/t/p/w92/kY4QnQsyjAKltT18raxf5YOGsH0.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Timo Tjahjanto",
@@ -723,6 +723,18 @@
       "imdbId": "tt50585222"
     },
     {
+      "id": 1446078,
+      "title": "The Curse of Tahu'a",
+      "releaseDate": "2027-03-24",
+      "poster": "https://image.tmdb.org/t/p/w92/3XNLCv7wRDcaR7QAuBedLGhP4DJ.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Benjamin Busnel",
+      "studioStr": "Parasomnia Productions / Sony Pictures Entertainment France",
+      "prestige": true,
+      "imdbId": "tt27727995"
+    },
+    {
       "id": 1139422,
       "title": "The Riders",
       "releaseDate": "2027-03-25",
@@ -954,7 +966,7 @@
       "id": 1417668,
       "title": "Star Wars: Starfighter",
       "releaseDate": "2027-05-28",
-      "poster": "https://image.tmdb.org/t/p/w92/6LJetiEQjXUE9kDpXavXpZN1Vjk.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/2LJy4MIFK658ix4mWHYwBAS6aKv.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Shawn Levy",
@@ -1009,6 +1021,18 @@
       "studioStr": "Warner Bros. Pictures / LuckyChap Entertainment",
       "prestige": true,
       "imdbId": "tt20374502"
+    },
+    {
+      "id": 1548004,
+      "title": "The Summer I Turned Pretty: The Movie",
+      "releaseDate": "2027-06-30",
+      "poster": "https://image.tmdb.org/t/p/w92/jw2Ip6BjS3Tbj51mftx8ZiRtpBy.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Jenny Han",
+      "studioStr": "Amazon MGM Studios / wiip",
+      "prestige": true,
+      "imdbId": "tt38353588"
     },
     {
       "id": 421892,
@@ -1470,7 +1494,7 @@
       "id": 1090869,
       "title": "The Lord of the Rings: The Hunt for Gollum",
       "releaseDate": "2027-12-17",
-      "poster": "https://image.tmdb.org/t/p/w92/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/dZIj0MxV54VLf39RaD4xjzjjLOY.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Andy Serkis",
@@ -1485,7 +1509,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Joe Russo, Anthony Russo",
+      "directorStr": "Anthony Russo, Joe Russo",
       "studioStr": "Marvel Studios / Kevin Feige Productions",
       "prestige": true,
       "imdbId": "tt21361444"
@@ -1729,6 +1753,18 @@
       "studioStr": "Apple Corps / Neal Street Productions",
       "prestige": true,
       "imdbId": "tt31419912"
+    },
+    {
+      "id": 1681263,
+      "title": "Untitled Donkey Kong Film",
+      "releaseDate": "2028-04-12",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": null,
+      "studioStr": "Nintendo / Universal Pictures",
+      "prestige": true,
+      "imdbId": null
     },
     {
       "id": 1293690,
