@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T00:00:16.452Z",
-  "count": 178,
+  "generatedAt": "2026-12-02T08:30:44.229Z",
+  "count": 177,
   "movies": [
     {
       "id": 1137888,
@@ -54,7 +54,7 @@
       "id": 1078446,
       "title": "Violent Night 2",
       "releaseDate": "2026-12-04",
-      "poster": "https://image.tmdb.org/t/p/w92/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Tommy Wirkola",
@@ -111,18 +111,6 @@
       "imdbId": "tt29122074"
     },
     {
-      "id": 1649403,
-      "title": "George Michael: The Faith Tour",
-      "releaseDate": "2026-12-11",
-      "poster": "https://image.tmdb.org/t/p/w92/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "David Austin, Andrew Morahan",
-      "studioStr": "Mercury Studios / George Michael Entertainment",
-      "prestige": true,
-      "imdbId": "tt40564737"
-    },
-    {
       "id": 1408207,
       "title": "Zero A.D.: The Birth of Christ",
       "releaseDate": "2026-12-11",
@@ -168,7 +156,7 @@
       "directorStr": "Togan Gökbakar",
       "studioStr": "Çamaşırhane Film",
       "prestige": false,
-      "imdbId": null
+      "imdbId": "tt38950598"
     },
     {
       "id": 1566920,
@@ -193,18 +181,6 @@
       "studioStr": "CaliWood Pictures / Romulus Entertainment",
       "prestige": true,
       "imdbId": "tt30057115"
-    },
-    {
-      "id": 1841136,
-      "title": "the eternal sunshine tour",
-      "releaseDate": "2026-12-12",
-      "poster": "https://image.tmdb.org/t/p/w92/snc1ZpcrS1ZENVNiAbpbWA2HbTN.jpg",
-      "format": "digital",
-      "reRelease": false,
-      "directorStr": "Christian Breslauer",
-      "studioStr": "Babydoll Music / Universal Music Group",
-      "prestige": true,
-      "imdbId": "tt42694116"
     },
     {
       "id": 1389765,
@@ -234,7 +210,7 @@
       "id": 1003596,
       "title": "Avengers: Doomsday",
       "releaseDate": "2026-12-18",
-      "poster": "https://image.tmdb.org/t/p/w92/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/6SrvLAaMnFRt8qIjFhBmCtC4qQc.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Joe Russo, Anthony Russo",
@@ -258,7 +234,7 @@
       "id": 1421903,
       "title": "Werwulf",
       "releaseDate": "2026-12-25",
-      "poster": "https://image.tmdb.org/t/p/w92/jRG1yzGvN0OC0Umon2mzLrFRVll.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Robert Eggers",
@@ -277,18 +253,6 @@
       "studioStr": "Disney Parks Programming",
       "prestige": true,
       "imdbId": null
-    },
-    {
-      "id": 1372443,
-      "title": "Mr. Irrelevant",
-      "releaseDate": "2026-12-25",
-      "poster": "https://image.tmdb.org/t/p/w92/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Jonathan Levine",
-      "studioStr": "Skydance Sports / Domain Entertainment",
-      "prestige": true,
-      "imdbId": "tt30093348"
     },
     {
       "id": 1619903,
@@ -378,12 +342,12 @@
       "id": 701244,
       "title": "The Take",
       "releaseDate": "2027-01-15",
-      "poster": "https://image.tmdb.org/t/p/w92/1ra8PqdnBCdYC2Cq5thIDaXJl2a.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/qIFVyNGvIvzWePQcUBZI4386wxy.jpg",
       "format": "digital",
       "reRelease": false,
       "directorStr": "Fernando Meirelles",
-      "studioStr": "Genre Films",
-      "prestige": false,
+      "studioStr": "Genre Films / O2 Filmes",
+      "prestige": true,
       "imdbId": "tt12455636"
     },
     {
@@ -529,6 +493,18 @@
       "studioStr": "Pascal Pictures / C.S. Lewis Company",
       "prestige": true,
       "imdbId": "tt9077514"
+    },
+    {
+      "id": 1379418,
+      "title": "Retreat",
+      "releaseDate": "2027-02-12",
+      "poster": "https://image.tmdb.org/t/p/w92/j9RCAQwz2NPCt89M9xMCooOYtDJ.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Ted Evans",
+      "studioStr": "The Fold / 104 Films",
+      "prestige": true,
+      "imdbId": "tt8601738"
     },
     {
       "id": 1337446,
@@ -879,6 +855,18 @@
       "imdbId": "tt29873948"
     },
     {
+      "id": 953295,
+      "title": "Voltron",
+      "releaseDate": "2027-05-05",
+      "poster": "https://image.tmdb.org/t/p/w92/sqa4vVRMicrWhD1leBNP5QPKvvb.jpg",
+      "format": "digital",
+      "reRelease": false,
+      "directorStr": "Rawson Marshall Thurber",
+      "studioStr": "Hidden Pictures / Hobie Films",
+      "prestige": true,
+      "imdbId": "tt0472429"
+    },
+    {
       "id": 1559269,
       "title": "Everybody Wants to F*ck Me",
       "releaseDate": "2027-05-06",
@@ -1038,7 +1026,7 @@
       "id": 421892,
       "title": "Shrek 5",
       "releaseDate": "2027-06-30",
-      "poster": "https://image.tmdb.org/t/p/w92/m9jLiemA7t2umlXKptDwtIUHU8l.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/zVGvsXptUWd1PgptipLNoIQYytW.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Walt Dohrn, Conrad Vernon",
@@ -1509,7 +1497,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Anthony Russo, Joe Russo",
+      "directorStr": "Joe Russo, Anthony Russo",
       "studioStr": "Marvel Studios / Kevin Feige Productions",
       "prestige": true,
       "imdbId": "tt21361444"
@@ -1533,7 +1521,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/bUwerUHi2ZbxELYs2uWo6Bsa67L.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": null,
+      "directorStr": "Thurop Van Orman",
       "studioStr": "Sony Pictures Animation",
       "prestige": true,
       "imdbId": "tt37618007"
