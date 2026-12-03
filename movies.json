@@ -1,19 +1,7 @@
 {
-  "generatedAt": "2026-12-02T08:30:44.229Z",
-  "count": 177,
+  "generatedAt": "2026-12-03T13:08:57.152Z",
+  "count": 176,
   "movies": [
-    {
-      "id": 1137888,
-      "title": "The Man with the Bag",
-      "releaseDate": "2026-12-02",
-      "poster": "https://image.tmdb.org/t/p/w92/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "format": "streaming",
-      "reRelease": false,
-      "directorStr": "Adam Shankman",
-      "studioStr": "Grey Matter Productions / Amazon MGM Studios",
-      "prestige": true,
-      "imdbId": "tt16995302"
-    },
     {
       "id": 1591961,
       "title": "My Crazy Feminist Girlfriend",
@@ -210,7 +198,7 @@
       "id": 1003596,
       "title": "Avengers: Doomsday",
       "releaseDate": "2026-12-18",
-      "poster": "https://image.tmdb.org/t/p/w92/6SrvLAaMnFRt8qIjFhBmCtC4qQc.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Joe Russo, Anthony Russo",
@@ -219,21 +207,9 @@
       "imdbId": "tt21357150"
     },
     {
-      "id": 1260649,
-      "title": "Jumanji: Open World",
-      "releaseDate": "2026-12-25",
-      "poster": "https://image.tmdb.org/t/p/w92/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Jake Kasdan",
-      "studioStr": "Matt Tolmach Productions / Seven Bucks Productions",
-      "prestige": true,
-      "imdbId": "tt26735127"
-    },
-    {
       "id": 1421903,
       "title": "Werwulf",
-      "releaseDate": "2026-12-25",
+      "releaseDate": "2026-12-24",
       "poster": "https://image.tmdb.org/t/p/w92/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "format": "theatrical",
       "reRelease": false,
@@ -243,16 +219,16 @@
       "imdbId": "tt35514120"
     },
     {
-      "id": 1824966,
-      "title": "Disney Parks Magical Christmas Day Parade",
+      "id": 1621673,
+      "title": "Sukiyaki",
       "releaseDate": "2026-12-25",
-      "poster": null,
+      "poster": "https://image.tmdb.org/t/p/w92/75A08il8gi8ToPCEAFqWdCwoZ1.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": null,
-      "studioStr": "Disney Parks Programming",
+      "directorStr": "Takahisa Zeze",
+      "studioStr": "TOHO / AX-ON",
       "prestige": true,
-      "imdbId": null
+      "imdbId": "tt44939485"
     },
     {
       "id": 1619903,
@@ -342,7 +318,7 @@
       "id": 701244,
       "title": "The Take",
       "releaseDate": "2027-01-15",
-      "poster": "https://image.tmdb.org/t/p/w92/qIFVyNGvIvzWePQcUBZI4386wxy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
       "format": "digital",
       "reRelease": false,
       "directorStr": "Fernando Meirelles",
@@ -433,6 +409,18 @@
       "studioStr": "Benaroya Pictures / Dor Film",
       "prestige": false,
       "imdbId": "tt8382400"
+    },
+    {
+      "id": 1075981,
+      "title": "Visitation",
+      "releaseDate": "2027-01-29",
+      "poster": "https://image.tmdb.org/t/p/w92/g8rTLIm36lKW47zc8WKijA4XcQG.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Nicolas Pesce",
+      "studioStr": "Rumble Films / Keeper Pictures",
+      "prestige": true,
+      "imdbId": "tt26341409"
     },
     {
       "id": 1384758,
@@ -954,7 +942,7 @@
       "id": 1417668,
       "title": "Star Wars: Starfighter",
       "releaseDate": "2027-05-28",
-      "poster": "https://image.tmdb.org/t/p/w92/2LJy4MIFK658ix4mWHYwBAS6aKv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Shawn Levy",
