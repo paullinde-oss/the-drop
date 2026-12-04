@@ -1,31 +1,7 @@
 {
-  "generatedAt": "2026-12-03T13:08:57.152Z",
-  "count": 176,
+  "generatedAt": "2026-12-04T19:38:58.322Z",
+  "count": 175,
   "movies": [
-    {
-      "id": 1591961,
-      "title": "My Crazy Feminist Girlfriend",
-      "releaseDate": "2026-12-03",
-      "poster": "https://image.tmdb.org/t/p/w92/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
-      "format": "streaming",
-      "reRelease": false,
-      "directorStr": "Keiichi Kobayashi",
-      "studioStr": "AOI Pro. / Netflix",
-      "prestige": true,
-      "imdbId": "tt39107065"
-    },
-    {
-      "id": 1587351,
-      "title": "Summer High",
-      "releaseDate": "2026-12-03",
-      "poster": "https://image.tmdb.org/t/p/w92/sfisKhq7gMadGapvyj6T3sj4zE6.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Santiago Dellape",
-      "studioStr": "Gancho de Nuvem / A Fábrica",
-      "prestige": true,
-      "imdbId": "tt40423349"
-    },
     {
       "id": 1452168,
       "title": "Behemoth!",
@@ -42,7 +18,7 @@
       "id": 1078446,
       "title": "Violent Night 2",
       "releaseDate": "2026-12-04",
-      "poster": "https://image.tmdb.org/t/p/w92/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Tommy Wirkola",
@@ -81,7 +57,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
       "format": "digital",
       "reRelease": false,
-      "directorStr": "Matt Danner",
+      "directorStr": "Matt Danner, Gino Nichele",
       "studioStr": "Bardel Entertainment / Walt Disney Pictures",
       "prestige": true,
       "imdbId": "tt48503221"
@@ -243,6 +219,18 @@
       "imdbId": "tt43686286"
     },
     {
+      "id": 1856989,
+      "title": "Venice Kiss",
+      "releaseDate": "2027-01-02",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": null,
+      "studioStr": null,
+      "prestige": false,
+      "imdbId": null
+    },
+    {
       "id": 1429574,
       "title": "Nothing to Lose",
       "releaseDate": "2027-01-06",
@@ -282,7 +270,7 @@
       "id": 621304,
       "title": "Children of Blood and Bone",
       "releaseDate": "2027-01-15",
-      "poster": "https://image.tmdb.org/t/p/w92/qxUPu92DF5Bo6jcCDhnMTHFPEEc.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/wDKSMq8eHIA0Jox8qH5qPCq1e1j.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Gina Prince-Bythewood",
@@ -781,18 +769,6 @@
       "studioStr": "Almost Friday Media / Paramount Primal",
       "prestige": true,
       "imdbId": "tt43677673"
-    },
-    {
-      "id": 1397972,
-      "title": "Panic Carefully",
-      "releaseDate": "2027-04-09",
-      "poster": "https://image.tmdb.org/t/p/w92/h8Nh8xIPUtztXxRxSBfLizwqY9.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Sam Esmail",
-      "studioStr": "Warner Bros. Pictures / Esmail Corp",
-      "prestige": true,
-      "imdbId": "tt34900169"
     },
     {
       "id": 1718699,
@@ -1485,7 +1461,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Joe Russo, Anthony Russo",
+      "directorStr": "Anthony Russo, Joe Russo",
       "studioStr": "Marvel Studios / Kevin Feige Productions",
       "prestige": true,
       "imdbId": "tt21361444"
@@ -2087,6 +2063,18 @@
       "reRelease": false,
       "directorStr": null,
       "studioStr": "Walt Disney Animation Studios",
+      "prestige": true,
+      "imdbId": null
+    },
+    {
+      "id": 1858605,
+      "title": "Sonic the Hedgehog 5",
+      "releaseDate": "2029-08-12",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": null,
+      "studioStr": "Paramount Pictures",
       "prestige": true,
       "imdbId": null
     },
