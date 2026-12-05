@@ -1,67 +1,7 @@
 {
-  "generatedAt": "2026-12-04T19:38:58.322Z",
-  "count": 175,
+  "generatedAt": "2026-12-05T19:07:05.080Z",
+  "count": 168,
   "movies": [
-    {
-      "id": 1452168,
-      "title": "Behemoth!",
-      "releaseDate": "2026-12-04",
-      "poster": "https://image.tmdb.org/t/p/w92/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Tony Gilroy",
-      "studioStr": "Searchlight Pictures",
-      "prestige": true,
-      "imdbId": "tt36415529"
-    },
-    {
-      "id": 1078446,
-      "title": "Violent Night 2",
-      "releaseDate": "2026-12-04",
-      "poster": "https://image.tmdb.org/t/p/w92/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Tommy Wirkola",
-      "studioStr": "87North Productions / Universal Pictures",
-      "prestige": true,
-      "imdbId": "tt32432428"
-    },
-    {
-      "id": 940009,
-      "title": "Ray Gunn",
-      "releaseDate": "2026-12-04",
-      "poster": "https://image.tmdb.org/t/p/w92/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "format": "streaming",
-      "reRelease": false,
-      "directorStr": "Brad Bird",
-      "studioStr": "Skydance Animation / Netflix Animation Studios",
-      "prestige": true,
-      "imdbId": "tt18270542"
-    },
-    {
-      "id": 1572423,
-      "title": "Games We Play",
-      "releaseDate": "2026-12-04",
-      "poster": "https://image.tmdb.org/t/p/w92/s817qPF555GM6eUZrx2y7dV7Av6.jpg",
-      "format": "digital",
-      "reRelease": false,
-      "directorStr": "Rachael Dahl",
-      "studioStr": "Blue Fox Entertainment / Vertical",
-      "prestige": true,
-      "imdbId": "tt38643318"
-    },
-    {
-      "id": 1519780,
-      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "releaseDate": "2026-12-04",
-      "poster": "https://image.tmdb.org/t/p/w92/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
-      "format": "digital",
-      "reRelease": false,
-      "directorStr": "Matt Danner, Gino Nichele",
-      "studioStr": "Bardel Entertainment / Walt Disney Pictures",
-      "prestige": true,
-      "imdbId": "tt48503221"
-    },
     {
       "id": 1421967,
       "title": "Violette",
@@ -147,33 +87,9 @@
       "imdbId": "tt30057115"
     },
     {
-      "id": 1389765,
-      "title": "Batman: Knightfall Part 2: Knightquest",
-      "releaseDate": "2026-12-15",
-      "poster": "https://image.tmdb.org/t/p/w92/9jGwTCEYaOg3xxnKFaL5ukVexLp.jpg",
-      "format": "physical",
-      "reRelease": false,
-      "directorStr": "Jeff Wamester",
-      "studioStr": "Warner Bros. Animation / DC",
-      "prestige": true,
-      "imdbId": "tt38807532"
-    },
-    {
-      "id": 1170608,
-      "title": "Dune: Part Three",
-      "releaseDate": "2026-12-18",
-      "poster": "https://image.tmdb.org/t/p/w92/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Denis Villeneuve",
-      "studioStr": "Legendary Pictures / Image Nation Studios",
-      "prestige": true,
-      "imdbId": "tt31378509"
-    },
-    {
       "id": 1003596,
       "title": "Avengers: Doomsday",
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-16",
       "poster": "https://image.tmdb.org/t/p/w92/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
       "format": "theatrical",
       "reRelease": false,
@@ -313,18 +229,6 @@
       "studioStr": "Genre Films / O2 Filmes",
       "prestige": true,
       "imdbId": "tt12455636"
-    },
-    {
-      "id": 1115030,
-      "title": "Animal Friends",
-      "releaseDate": "2027-01-22",
-      "poster": "https://image.tmdb.org/t/p/w92/AfJldsj8a42yeg9Ued3MdgbfWnC.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Peter Atencio",
-      "studioStr": "Legendary Pictures / Maximum Effort",
-      "prestige": true,
-      "imdbId": "tt16911616"
     },
     {
       "id": 1477319,
@@ -759,6 +663,18 @@
       "imdbId": "tt26768234"
     },
     {
+      "id": 1397972,
+      "title": "Panic Carefully",
+      "releaseDate": "2027-04-09",
+      "poster": "https://image.tmdb.org/t/p/w92/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Sam Esmail",
+      "studioStr": "Esmail Corp / Red Om Films",
+      "prestige": true,
+      "imdbId": "tt34900169"
+    },
+    {
       "id": 1731801,
       "title": "Boys for Life",
       "releaseDate": "2027-04-09",
@@ -918,7 +834,7 @@
       "id": 1417668,
       "title": "Star Wars: Starfighter",
       "releaseDate": "2027-05-28",
-      "poster": "https://image.tmdb.org/t/p/w92/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/2LJy4MIFK658ix4mWHYwBAS6aKv.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Shawn Levy",
@@ -954,7 +870,7 @@
       "id": 911916,
       "title": "Spider-Man: Beyond the Spider-Verse",
       "releaseDate": "2027-06-18",
-      "poster": "https://image.tmdb.org/t/p/w92/9KAe39xqyZnv9J4W3DRGdQqX82h.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/vhmHrWUrUKoctCwXhYTJzLGy0t9.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Bob Persichetti, Justin K. Thompson",
@@ -1461,7 +1377,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Anthony Russo, Joe Russo",
+      "directorStr": "Joe Russo, Anthony Russo",
       "studioStr": "Marvel Studios / Kevin Feige Productions",
       "prestige": true,
       "imdbId": "tt21361444"
