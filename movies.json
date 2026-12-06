@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T19:07:05.080Z",
-  "count": 168,
+  "generatedAt": "2026-12-06T19:05:05.139Z",
+  "count": 169,
   "movies": [
     {
       "id": 1421967,
@@ -75,22 +75,10 @@
       "imdbId": "tt39110207"
     },
     {
-      "id": 1213643,
-      "title": "Killing Castro",
-      "releaseDate": "2026-12-11",
-      "poster": "https://image.tmdb.org/t/p/w92/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-      "format": "digital",
-      "reRelease": false,
-      "directorStr": "Eif Rivera",
-      "studioStr": "CaliWood Pictures / Romulus Entertainment",
-      "prestige": true,
-      "imdbId": "tt30057115"
-    },
-    {
       "id": 1003596,
       "title": "Avengers: Doomsday",
       "releaseDate": "2026-12-16",
-      "poster": "https://image.tmdb.org/t/p/w92/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Joe Russo, Anthony Russo",
@@ -198,7 +186,7 @@
       "id": 1761856,
       "title": "Storm",
       "releaseDate": "2027-01-15",
-      "poster": "https://image.tmdb.org/t/p/w92/7A50MxZcU19YOsFGDsB2pBgHOG9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/1VYEGbR8nRzJjiUL3d43LEFuiJp.jpg",
       "format": "streaming",
       "reRelease": false,
       "directorStr": "Edouard Salier",
@@ -639,6 +627,18 @@
       "imdbId": null
     },
     {
+      "id": 1290379,
+      "title": "Road House 2",
+      "releaseDate": "2027-03-31",
+      "poster": "https://image.tmdb.org/t/p/w92/zJjZY8SeAsQIJfXvBX0EDrLcCdW.jpg",
+      "format": "digital",
+      "reRelease": false,
+      "directorStr": "Ilya Naishuller",
+      "studioStr": "Silver Pictures / Nine Stories Productions",
+      "prestige": true,
+      "imdbId": "tt32367444"
+    },
+    {
       "id": 1573054,
       "title": "Play House",
       "releaseDate": "2027-04-02",
@@ -663,18 +663,6 @@
       "imdbId": "tt26768234"
     },
     {
-      "id": 1397972,
-      "title": "Panic Carefully",
-      "releaseDate": "2027-04-09",
-      "poster": "https://image.tmdb.org/t/p/w92/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Sam Esmail",
-      "studioStr": "Esmail Corp / Red Om Films",
-      "prestige": true,
-      "imdbId": "tt34900169"
-    },
-    {
       "id": 1731801,
       "title": "Boys for Life",
       "releaseDate": "2027-04-09",
@@ -685,6 +673,18 @@
       "studioStr": "Almost Friday Media / Paramount Primal",
       "prestige": true,
       "imdbId": "tt43677673"
+    },
+    {
+      "id": 1397972,
+      "title": "Panic Carefully",
+      "releaseDate": "2027-04-09",
+      "poster": "https://image.tmdb.org/t/p/w92/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Sam Esmail",
+      "studioStr": "Esmail Corp / Red Om Films",
+      "prestige": true,
+      "imdbId": "tt34900169"
     },
     {
       "id": 1718699,
@@ -706,7 +706,7 @@
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Chloe Domont",
-      "studioStr": "NEON / Republic Pictures",
+      "studioStr": "MRC / T-Street",
       "prestige": true,
       "imdbId": "tt36931184"
     },
@@ -942,7 +942,7 @@
       "id": 1646360,
       "title": "Fake Skating",
       "releaseDate": "2027-07-16",
-      "poster": null,
+      "poster": "https://image.tmdb.org/t/p/w92/hffIQJ2frm2HISo4ZlFwfiUHGQV.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Josh Boone",
@@ -1345,6 +1345,18 @@
       "studioStr": "Walt Disney Animation Studios",
       "prestige": true,
       "imdbId": "tt26680923"
+    },
+    {
+      "id": 1861520,
+      "title": "Murder Drones film",
+      "releaseDate": "2027-12-03",
+      "poster": "https://image.tmdb.org/t/p/w92/zE1skThd1JuaDWjSS8H9W2Vexas.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": null,
+      "studioStr": "21 Laps Entertainment / Columbia Pictures",
+      "prestige": true,
+      "imdbId": null
     },
     {
       "id": 1712303,
