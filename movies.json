@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T00:20:35.047Z",
-  "count": 165,
+  "generatedAt": "2026-12-08T22:16:42.870Z",
+  "count": 166,
   "movies": [
     {
       "id": 1421967,
@@ -28,7 +28,7 @@
     },
     {
       "id": 1532610,
-      "title": "Ink",
+      "title": "INK",
       "releaseDate": "2026-12-11",
       "poster": "https://image.tmdb.org/t/p/w92/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
       "format": "digital",
@@ -78,7 +78,7 @@
       "id": 1619903,
       "title": "The Unicorn That Said No",
       "releaseDate": "2027-01-01",
-      "poster": "https://image.tmdb.org/t/p/w92/wKrim5jP9EEptfXQ2wpvVeD9O1y.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/ysqRP2qoTQ7LPnvXicdNqK9zP56.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Marc-Uwe Kling",
@@ -96,7 +96,7 @@
       "directorStr": null,
       "studioStr": null,
       "prestige": false,
-      "imdbId": null
+      "imdbId": "tt52803323"
     },
     {
       "id": 1429574,
@@ -147,18 +147,6 @@
       "imdbId": "tt6779038"
     },
     {
-      "id": 1761856,
-      "title": "Storm",
-      "releaseDate": "2027-01-15",
-      "poster": "https://image.tmdb.org/t/p/w92/1VYEGbR8nRzJjiUL3d43LEFuiJp.jpg",
-      "format": "streaming",
-      "reRelease": false,
-      "directorStr": "Edouard Salier",
-      "studioStr": "Amazon MGM Studios / uMedia",
-      "prestige": true,
-      "imdbId": "tt40639469"
-    },
-    {
       "id": 1753605,
       "title": "The Tiger and Her Wings the Movie",
       "releaseDate": "2027-01-15",
@@ -169,6 +157,18 @@
       "studioStr": "TOHO / TOHO Studios",
       "prestige": true,
       "imdbId": null
+    },
+    {
+      "id": 1378760,
+      "title": "Painter",
+      "releaseDate": "2027-01-15",
+      "poster": "https://image.tmdb.org/t/p/w92/c8re2L7NYK8ndrzM3ImTxJSX6PO.jpg",
+      "format": "digital",
+      "reRelease": false,
+      "directorStr": "Garrett Warren",
+      "studioStr": "Lightstorm Entertainment / 20th Century Studios",
+      "prestige": true,
+      "imdbId": "tt34346117"
     },
     {
       "id": 701244,
@@ -558,7 +558,7 @@
       "id": 1288438,
       "title": "Godzilla x Kong: Supernova",
       "releaseDate": "2027-03-26",
-      "poster": "https://image.tmdb.org/t/p/w92/gEGDDG6QMDFZ1sV32CGxvzaVPnv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/vlnziaIsWbmNuEYNiDE4UOkYOPG.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Grant Sputore",
@@ -821,8 +821,8 @@
     {
       "id": 911916,
       "title": "Spider-Man: Beyond the Spider-Verse",
-      "releaseDate": "2027-06-16",
-      "poster": "https://image.tmdb.org/t/p/w92/tDNFKKSWHao7cKYWPstCgoBSyJ6.jpg",
+      "releaseDate": "2027-06-18",
+      "poster": "https://image.tmdb.org/t/p/w92/p5vmsLS98qZXWzsHt18O1nDFWxQ.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Bob Persichetti, Justin K. Thompson",
@@ -882,7 +882,7 @@
       "id": 1523140,
       "title": "Man of Tomorrow",
       "releaseDate": "2027-07-09",
-      "poster": "https://image.tmdb.org/t/p/w92/tYLgfKk3cEk7LskgxWyW37Nty01.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/YUy9hmpzUbXABAvag8zR9y5dSL.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "James Gunn",
@@ -1026,7 +1026,7 @@
       "id": 1554353,
       "title": "The Simpsons vs. the Future: The Movie",
       "releaseDate": "2027-09-03",
-      "poster": "https://image.tmdb.org/t/p/w92/iG1pMw9ufzXXQDTguT2okaZY3xe.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/40fUkmRhEN7ooQwrsc8MlixwTHy.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Rob Oliver, Mike B. Anderson",
@@ -1290,7 +1290,7 @@
       "id": 1024604,
       "title": "Frozen III",
       "releaseDate": "2027-11-24",
-      "poster": "https://image.tmdb.org/t/p/w92/qzVuYNqRX7rBBuUdobS2SWEni5R.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/g0TIDHZoVNtMIRYVHPncMxqSlOR.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Jennifer Lee",
@@ -1417,6 +1417,18 @@
       "studioStr": "Bad Robot / Zipper Bros Films",
       "prestige": true,
       "imdbId": "tt34622084"
+    },
+    {
+      "id": 1866240,
+      "title": "Resolution",
+      "releaseDate": "2028-01-28",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Christopher Landon",
+      "studioStr": "Blumhouse Atomic / Universal Pictures",
+      "prestige": true,
+      "imdbId": "tt53104679"
     },
     {
       "id": 1625381,
