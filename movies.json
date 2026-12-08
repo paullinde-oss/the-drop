@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T19:05:05.139Z",
-  "count": 169,
+  "generatedAt": "2026-12-08T00:20:35.047Z",
+  "count": 165,
   "movies": [
     {
       "id": 1421967,
@@ -39,42 +39,6 @@
       "imdbId": "tt37967547"
     },
     {
-      "id": 1785664,
-      "title": "Monster in Sheep's Clothing",
-      "releaseDate": "2026-12-11",
-      "poster": "https://image.tmdb.org/t/p/w92/gqGz9hj8T8p7M5XeFnb5BtKZrHU.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Yang Liping",
-      "studioStr": "Amazon MGM Studios",
-      "prestige": true,
-      "imdbId": "tt47906552"
-    },
-    {
-      "id": 1584720,
-      "title": "Recep Ivedik 8: On Tab",
-      "releaseDate": "2026-12-11",
-      "poster": "https://image.tmdb.org/t/p/w92/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
-      "format": "digital",
-      "reRelease": false,
-      "directorStr": "Togan Gökbakar",
-      "studioStr": "Çamaşırhane Film",
-      "prestige": false,
-      "imdbId": "tt38950598"
-    },
-    {
-      "id": 1566920,
-      "title": "The Apothecary Diaries: The Late Lady's Treasure",
-      "releaseDate": "2026-12-11",
-      "poster": "https://image.tmdb.org/t/p/w92/2EqHHvFwcJLG1cxJTTLwefO3dfT.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Norihiro Naganuma",
-      "studioStr": "TOHO animation STUDIO / OLM",
-      "prestige": true,
-      "imdbId": "tt39110207"
-    },
-    {
       "id": 1003596,
       "title": "Avengers: Doomsday",
       "releaseDate": "2026-12-16",
@@ -89,7 +53,7 @@
     {
       "id": 1421903,
       "title": "Werwulf",
-      "releaseDate": "2026-12-24",
+      "releaseDate": "2026-12-25",
       "poster": "https://image.tmdb.org/t/p/w92/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "format": "theatrical",
       "reRelease": false,
@@ -618,7 +582,7 @@
       "id": 1749570,
       "title": "ENJU",
       "releaseDate": "2027-03-26",
-      "poster": "https://image.tmdb.org/t/p/w92/2mrblS0C5EH8pTUcVY57brZQwx1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/yeislnXKENHodo9K06UXsOUJgJs.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Shigeaki Kubo",
@@ -630,7 +594,7 @@
       "id": 1290379,
       "title": "Road House 2",
       "releaseDate": "2027-03-31",
-      "poster": "https://image.tmdb.org/t/p/w92/zJjZY8SeAsQIJfXvBX0EDrLcCdW.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/9De4Y41RcC4xMrqj5u86CQInSCz.jpg",
       "format": "digital",
       "reRelease": false,
       "directorStr": "Ilya Naishuller",
@@ -675,18 +639,6 @@
       "imdbId": "tt43677673"
     },
     {
-      "id": 1397972,
-      "title": "Panic Carefully",
-      "releaseDate": "2027-04-09",
-      "poster": "https://image.tmdb.org/t/p/w92/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Sam Esmail",
-      "studioStr": "Esmail Corp / Red Om Films",
-      "prestige": true,
-      "imdbId": "tt34900169"
-    },
-    {
       "id": 1718699,
       "title": "Not Alone",
       "releaseDate": "2027-04-16",
@@ -714,7 +666,7 @@
       "id": 1306322,
       "title": "Spaceballs: The New One",
       "releaseDate": "2027-04-23",
-      "poster": "https://image.tmdb.org/t/p/w92/9usPcpMm8GhzkHIXqiklhPrflY3.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/AeQhhuQTUairA08N6jqagNHlkIm.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Josh Greenbaum",
@@ -869,8 +821,8 @@
     {
       "id": 911916,
       "title": "Spider-Man: Beyond the Spider-Verse",
-      "releaseDate": "2027-06-18",
-      "poster": "https://image.tmdb.org/t/p/w92/vhmHrWUrUKoctCwXhYTJzLGy0t9.jpg",
+      "releaseDate": "2027-06-16",
+      "poster": "https://image.tmdb.org/t/p/w92/tDNFKKSWHao7cKYWPstCgoBSyJ6.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Bob Persichetti, Justin K. Thompson",
@@ -1072,12 +1024,12 @@
     },
     {
       "id": 1554353,
-      "title": "The New Simpsons Movie",
+      "title": "The Simpsons vs. the Future: The Movie",
       "releaseDate": "2027-09-03",
       "poster": "https://image.tmdb.org/t/p/w92/iG1pMw9ufzXXQDTguT2okaZY3xe.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "David Silverman, Rob Oliver",
+      "directorStr": "Rob Oliver, Mike B. Anderson",
       "studioStr": "Gracie Films / 20th Century Animation",
       "prestige": true,
       "imdbId": "tt38561132"
@@ -1347,18 +1299,6 @@
       "imdbId": "tt26680923"
     },
     {
-      "id": 1861520,
-      "title": "Murder Drones film",
-      "releaseDate": "2027-12-03",
-      "poster": "https://image.tmdb.org/t/p/w92/zE1skThd1JuaDWjSS8H9W2Vexas.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": null,
-      "studioStr": "21 Laps Entertainment / Columbia Pictures",
-      "prestige": true,
-      "imdbId": null
-    },
-    {
       "id": 1712303,
       "title": "24 Jump Street",
       "releaseDate": "2027-12-10",
@@ -1389,7 +1329,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Joe Russo, Anthony Russo",
+      "directorStr": "Anthony Russo, Joe Russo",
       "studioStr": "Marvel Studios / Kevin Feige Productions",
       "prestige": true,
       "imdbId": "tt21361444"
@@ -1693,6 +1633,18 @@
       "studioStr": "Paramount Pictures / TFC Productions",
       "prestige": true,
       "imdbId": "tt27371816"
+    },
+    {
+      "id": 1861052,
+      "title": "Final Destination 7 : Riptide",
+      "releaseDate": "2028-05-12",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": null,
+      "studioStr": "Warner Bros. Pictures",
+      "prestige": true,
+      "imdbId": null
     },
     {
       "id": 1467853,
