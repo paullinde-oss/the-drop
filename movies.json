@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T01:19:18.247Z",
-  "count": 162,
+  "generatedAt": "2026-12-11T04:07:34.264Z",
+  "count": 164,
   "movies": [
     {
       "id": 1408207,
@@ -17,7 +17,7 @@
     {
       "id": 1003596,
       "title": "Avengers: Doomsday",
-      "releaseDate": "2026-12-16",
+      "releaseDate": "2026-12-15",
       "poster": "https://image.tmdb.org/t/p/w92/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "format": "theatrical",
       "reRelease": false,
@@ -186,7 +186,7 @@
       "id": 1442761,
       "title": "Slayground",
       "releaseDate": "2027-01-29",
-      "poster": "https://image.tmdb.org/t/p/w92/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/3m58Hksk2R4MXdGeT0GxDZWG94V.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Jeremy Saulnier",
@@ -282,7 +282,7 @@
       "id": 1752217,
       "title": "Leviathan",
       "releaseDate": "2027-02-11",
-      "poster": "https://image.tmdb.org/t/p/w92/71pwVFoF91NLXGgyas9zNGxB9cd.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/7kiyyh2ozPhKGi2zC9bejHBQm2A.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Michihito Fujii, Ryohei Shingu",
@@ -294,7 +294,7 @@
       "id": 1147572,
       "title": "Narnia: The Magician's Nephew",
       "releaseDate": "2027-02-12",
-      "poster": "https://image.tmdb.org/t/p/w92/s8Sr5BRjEzOnD6sxBvxUI4qrkrs.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/yrqR0qquy4JOfqZCsFJV7vJoOSh.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Greta Gerwig",
@@ -591,6 +591,18 @@
       "imdbId": "tt26768234"
     },
     {
+      "id": 1425932,
+      "title": "Romy and Michele 2",
+      "releaseDate": "2027-04-08",
+      "poster": "https://image.tmdb.org/t/p/w92/kd0vbccAeeLFjp3tBAV562Tttdh.jpg",
+      "format": "digital",
+      "reRelease": false,
+      "directorStr": "Tim Federle",
+      "studioStr": "20th Century Studios / Laurence Mark Productions",
+      "prestige": true,
+      "imdbId": "tt32096220"
+    },
+    {
       "id": 1731801,
       "title": "Boys for Life",
       "releaseDate": "2027-04-09",
@@ -606,7 +618,7 @@
       "id": 1718699,
       "title": "Not Alone",
       "releaseDate": "2027-04-16",
-      "poster": "https://image.tmdb.org/t/p/w92/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/rcTPOhSlqNd30fdVJPjfc6X6nx1.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Eric Guillon, Claire Dodgson, Jonathan del Val",
@@ -630,13 +642,25 @@
       "id": 1306322,
       "title": "Spaceballs: The New One",
       "releaseDate": "2027-04-23",
-      "poster": "https://image.tmdb.org/t/p/w92/7a4nVDgbb449VbCWnEQJVBU2Yw7.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/hpL58seyWxFiqYEA3zAN7CBJ37q.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Josh Greenbaum",
       "studioStr": "Brooksfilms / Imagine Entertainment",
       "prestige": true,
       "imdbId": "tt32659463"
+    },
+    {
+      "id": 1436369,
+      "title": "The Tailcoat Collector",
+      "releaseDate": "2027-04-29",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Tomás Portella",
+      "studioStr": "Ukbar Filmes / Gullane Entretenimento",
+      "prestige": true,
+      "imdbId": "tt36539653"
     },
     {
       "id": 1177369,
@@ -774,7 +798,7 @@
       "id": 1458319,
       "title": "How to Train Your Dragon 2",
       "releaseDate": "2027-06-11",
-      "poster": "https://image.tmdb.org/t/p/w92/6VlnDSuTmBPW6a45Qxp5qeDINBq.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/cCWu39xB8P5SFRCaCxgkzmxy9jE.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Dean DeBlois",
@@ -990,7 +1014,7 @@
       "id": 1554353,
       "title": "The Simpsons vs. the Future: The Movie",
       "releaseDate": "2027-09-03",
-      "poster": "https://image.tmdb.org/t/p/w92/40fUkmRhEN7ooQwrsc8MlixwTHy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/rgjhlRfSSPmAN8mtDROw3NZsn1K.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Rob Oliver, Mike B. Anderson",
@@ -1293,7 +1317,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Joe Russo, Anthony Russo",
+      "directorStr": "Anthony Russo, Joe Russo",
       "studioStr": "Marvel Studios / Kevin Feige Productions",
       "prestige": true,
       "imdbId": "tt21361444"
@@ -1317,7 +1341,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/bUwerUHi2ZbxELYs2uWo6Bsa67L.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Thurop Van Orman",
+      "directorStr": null,
       "studioStr": "Sony Pictures Animation",
       "prestige": true,
       "imdbId": "tt37618007"
@@ -1417,6 +1441,18 @@
       "studioStr": "Pascal Pictures / Universal Pictures",
       "prestige": true,
       "imdbId": "tt33366208"
+    },
+    {
+      "id": 986373,
+      "title": "Hollow",
+      "releaseDate": "2028-02-11",
+      "poster": "https://image.tmdb.org/t/p/w92/l59zpc1DUkzCuBsjKBnEbFLBzRC.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Lindsey Anderson Beer",
+      "studioStr": "Broken Road Productions / LuckyChap Entertainment",
+      "prestige": true,
+      "imdbId": "tt21038830"
     },
     {
       "id": 806704,
@@ -1626,7 +1662,7 @@
       "id": 1467853,
       "title": "Miami Vice '85",
       "releaseDate": "2028-05-19",
-      "poster": "https://image.tmdb.org/t/p/w92/iMj4HaysrLx4VZr7oQLfIAHUxHo.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/4q0jXklCCBrJrMjfEKCw3r5BXHP.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Joseph Kosinski",
@@ -1887,18 +1923,6 @@
       "imdbId": "tt39085480"
     },
     {
-      "id": 1852171,
-      "title": "The Super Mario Odyssey Movie",
-      "releaseDate": "2029-04-04",
-      "poster": null,
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": null,
-      "studioStr": "Illumination / Universal Pictures",
-      "prestige": true,
-      "imdbId": null
-    },
-    {
       "id": 1380804,
       "title": "Game of Thrones: Aegon's Conquest",
       "releaseDate": "2029-06-06",
@@ -1941,7 +1965,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/qzMYKnT4MG1d0gnhwytr4cKhUvS.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "James Cameron",
+      "directorStr": null,
       "studioStr": "20th Century Studios / Lightstorm Entertainment",
       "prestige": true,
       "imdbId": "tt3095356"
