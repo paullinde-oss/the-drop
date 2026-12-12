@@ -1,19 +1,7 @@
 {
-  "generatedAt": "2026-12-11T04:07:34.264Z",
+  "generatedAt": "2026-12-12T04:00:05.599Z",
   "count": 164,
   "movies": [
-    {
-      "id": 1408207,
-      "title": "Zero A.D.: The Birth of Christ",
-      "releaseDate": "2026-12-11",
-      "poster": "https://image.tmdb.org/t/p/w92/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Alejandro Monteverde",
-      "studioStr": "Angel Studios / Kasbah Films",
-      "prestige": true,
-      "imdbId": "tt34491649"
-    },
     {
       "id": 1003596,
       "title": "Avengers: Doomsday",
@@ -85,6 +73,18 @@
       "studioStr": "Gaumont / Pictanovo",
       "prestige": true,
       "imdbId": "tt41328385"
+    },
+    {
+      "id": 1500774,
+      "title": "Ugly Cry",
+      "releaseDate": "2027-01-08",
+      "poster": "https://image.tmdb.org/t/p/w92/byW94YVuob0xT96XIXRT1zfddZZ.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Emily Robinson",
+      "studioStr": "More Avenue / Neon Heart Productions",
+      "prestige": true,
+      "imdbId": "tt37370006"
     },
     {
       "id": 1440769,
@@ -186,7 +186,7 @@
       "id": 1442761,
       "title": "Slayground",
       "releaseDate": "2027-01-29",
-      "poster": "https://image.tmdb.org/t/p/w92/3m58Hksk2R4MXdGeT0GxDZWG94V.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/kOMgxj7xwMTgoXGrzuobJHKqPNV.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Jeremy Saulnier",
@@ -378,7 +378,7 @@
       "id": 1533611,
       "title": "The Revenge of La Llorona",
       "releaseDate": "2027-02-26",
-      "poster": "https://image.tmdb.org/t/p/w92/5XjRvsQLZd5W7g934C3GHxjyNRj.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/tkfqRt8bmBbZl2LSzJRxB0LK0QT.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Santiago Menghini",
@@ -567,6 +567,18 @@
       "imdbId": "tt32367444"
     },
     {
+      "id": 1559269,
+      "title": "Everybody Wants to F*** Me",
+      "releaseDate": "2027-04-01",
+      "poster": "https://image.tmdb.org/t/p/w92/drBcCBZv8oYaqlKoFMoAKg17KVq.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Jonathan Schey",
+      "studioStr": "StudioCanal UK / LuckyChap Entertainment",
+      "prestige": true,
+      "imdbId": "tt38629979"
+    },
+    {
       "id": 1573054,
       "title": "Play House",
       "releaseDate": "2027-04-02",
@@ -685,18 +697,6 @@
       "studioStr": "Hidden Pictures / Hobie Films",
       "prestige": true,
       "imdbId": "tt0472429"
-    },
-    {
-      "id": 1559269,
-      "title": "Everybody Wants to F*ck Me",
-      "releaseDate": "2027-05-06",
-      "poster": "https://image.tmdb.org/t/p/w92/drBcCBZv8oYaqlKoFMoAKg17KVq.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Jonathan Schey",
-      "studioStr": "StudioCanal UK / LuckyChap Entertainment",
-      "prestige": true,
-      "imdbId": "tt38629979"
     },
     {
       "id": 532652,
@@ -1194,7 +1194,7 @@
       "id": 1710881,
       "title": "Treasure Island",
       "releaseDate": "2027-11-11",
-      "poster": null,
+      "poster": "https://image.tmdb.org/t/p/w92/cTFDPkgc03LHroByOU8eXL2MKSD.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Ridley Scott",
