@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T04:00:05.599Z",
+  "generatedAt": "2026-12-13T02:36:10.982Z",
   "count": 164,
   "movies": [
     {
@@ -183,10 +183,22 @@
       "imdbId": "tt37458298"
     },
     {
+      "id": 1384758,
+      "title": "Ice Age: Boiling Point",
+      "releaseDate": "2027-01-28",
+      "poster": "https://image.tmdb.org/t/p/w92/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "John Donkin",
+      "studioStr": "20th Century Animation",
+      "prestige": true,
+      "imdbId": "tt34512981"
+    },
+    {
       "id": 1442761,
       "title": "Slayground",
       "releaseDate": "2027-01-29",
-      "poster": "https://image.tmdb.org/t/p/w92/kOMgxj7xwMTgoXGrzuobJHKqPNV.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Jeremy Saulnier",
@@ -243,18 +255,6 @@
       "imdbId": "tt26341409"
     },
     {
-      "id": 1384758,
-      "title": "Ice Age: Boiling Point",
-      "releaseDate": "2027-02-05",
-      "poster": "https://image.tmdb.org/t/p/w92/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "John Donkin",
-      "studioStr": "20th Century Animation",
-      "prestige": true,
-      "imdbId": "tt34512981"
-    },
-    {
       "id": 1340208,
       "title": "Karōshi",
       "releaseDate": "2027-02-05",
@@ -282,7 +282,7 @@
       "id": 1752217,
       "title": "Leviathan",
       "releaseDate": "2027-02-11",
-      "poster": "https://image.tmdb.org/t/p/w92/7kiyyh2ozPhKGi2zC9bejHBQm2A.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/4FSykWbyUEj2kMcD7DbembrHCDH.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Michihito Fujii, Ryohei Shingu",
@@ -459,6 +459,18 @@
       "imdbId": "tt32492552"
     },
     {
+      "id": 1401586,
+      "title": "Sonic the Hedgehog 4",
+      "releaseDate": "2027-03-15",
+      "poster": "https://image.tmdb.org/t/p/w92/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Jeff Fowler",
+      "studioStr": "Paramount Pictures / Original Film",
+      "prestige": true,
+      "imdbId": "tt16744566"
+    },
+    {
       "id": 1085176,
       "title": "Demons",
       "releaseDate": "2027-03-18",
@@ -469,18 +481,6 @@
       "studioStr": "Kristi Films / Ukrainian State Film Agency",
       "prestige": true,
       "imdbId": "tt20149536"
-    },
-    {
-      "id": 1401586,
-      "title": "Sonic the Hedgehog 4",
-      "releaseDate": "2027-03-19",
-      "poster": "https://image.tmdb.org/t/p/w92/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Jeff Fowler",
-      "studioStr": "Paramount Pictures / Original Film",
-      "prestige": true,
-      "imdbId": "tt16744566"
     },
     {
       "id": 458896,
@@ -1317,7 +1317,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Anthony Russo, Joe Russo",
+      "directorStr": "Joe Russo, Anthony Russo",
       "studioStr": "Marvel Studios / Kevin Feige Productions",
       "prestige": true,
       "imdbId": "tt21361444"
@@ -1912,7 +1912,7 @@
     },
     {
       "id": 1468313,
-      "title": "Untitled Sonic Universe Film",
+      "title": "Untitled Shadow the Hedgehog Film",
       "releaseDate": "2028-12-22",
       "poster": null,
       "format": "theatrical",
@@ -1965,7 +1965,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/qzMYKnT4MG1d0gnhwytr4cKhUvS.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": null,
+      "directorStr": "James Cameron",
       "studioStr": "20th Century Studios / Lightstorm Entertainment",
       "prestige": true,
       "imdbId": "tt3095356"
