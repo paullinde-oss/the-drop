@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T02:36:10.982Z",
-  "count": 164,
+  "generatedAt": "2026-12-14T02:23:55.012Z",
+  "count": 163,
   "movies": [
     {
       "id": 1003596,
@@ -183,18 +183,6 @@
       "imdbId": "tt37458298"
     },
     {
-      "id": 1384758,
-      "title": "Ice Age: Boiling Point",
-      "releaseDate": "2027-01-28",
-      "poster": "https://image.tmdb.org/t/p/w92/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "John Donkin",
-      "studioStr": "20th Century Animation",
-      "prestige": true,
-      "imdbId": "tt34512981"
-    },
-    {
       "id": 1442761,
       "title": "Slayground",
       "releaseDate": "2027-01-29",
@@ -253,6 +241,18 @@
       "studioStr": "Rumble Films / Keeper Pictures",
       "prestige": true,
       "imdbId": "tt26341409"
+    },
+    {
+      "id": 1384758,
+      "title": "Ice Age: Boiling Point",
+      "releaseDate": "2027-02-05",
+      "poster": "https://image.tmdb.org/t/p/w92/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "John Donkin",
+      "studioStr": "20th Century Animation",
+      "prestige": true,
+      "imdbId": "tt34512981"
     },
     {
       "id": 1340208,
@@ -726,7 +726,7 @@
       "id": 1109469,
       "title": "Beach Read",
       "releaseDate": "2027-05-07",
-      "poster": null,
+      "poster": "https://image.tmdb.org/t/p/w92/nKfekSQAlXd11EDJGrC8yDNS80P.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Yulin Kuang",
@@ -750,7 +750,7 @@
       "id": 1273739,
       "title": "The Catch",
       "releaseDate": "2027-05-21",
-      "poster": null,
+      "poster": "https://image.tmdb.org/t/p/w92/3cbCqA5xmhRJZCg32y8FEql6eKT.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Dave McCary",
@@ -1647,22 +1647,10 @@
       "imdbId": "tt27371816"
     },
     {
-      "id": 1861052,
-      "title": "Final Destination 7 : Riptide",
-      "releaseDate": "2028-05-12",
-      "poster": null,
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": null,
-      "studioStr": "Warner Bros. Pictures",
-      "prestige": true,
-      "imdbId": null
-    },
-    {
       "id": 1467853,
       "title": "Miami Vice '85",
       "releaseDate": "2028-05-19",
-      "poster": "https://image.tmdb.org/t/p/w92/4q0jXklCCBrJrMjfEKCw3r5BXHP.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/iMj4HaysrLx4VZr7oQLfIAHUxHo.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Joseph Kosinski",
@@ -1864,7 +1852,7 @@
     },
     {
       "id": 1545226,
-      "title": "Untitled hybrid live-action Teenage Mutant Ninja Turtles",
+      "title": "Untitled Live-Action Hybrid Teenage Mutant Ninja Turtles",
       "releaseDate": "2028-11-17",
       "poster": "https://image.tmdb.org/t/p/w92/np6pwnasv7gwCM3qcODwfO6pKIv.jpg",
       "format": "theatrical",
@@ -1912,7 +1900,7 @@
     },
     {
       "id": 1468313,
-      "title": "Untitled Shadow the Hedgehog Film",
+      "title": "Untitled Sonic Universe Movie",
       "releaseDate": "2028-12-22",
       "poster": null,
       "format": "theatrical",
