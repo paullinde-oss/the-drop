@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T02:23:55.012Z",
-  "count": 163,
+  "generatedAt": "2026-12-15T08:16:00.404Z",
+  "count": 169,
   "movies": [
     {
       "id": 1003596,
       "title": "Avengers: Doomsday",
       "releaseDate": "2026-12-15",
-      "poster": "https://image.tmdb.org/t/p/w92/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Joe Russo, Anthony Russo",
@@ -159,6 +159,18 @@
       "imdbId": "tt12455636"
     },
     {
+      "id": 1495535,
+      "title": "Dennis",
+      "releaseDate": "2027-01-22",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Emily Mortimer",
+      "studioStr": "A24 / Fruit Tree",
+      "prestige": true,
+      "imdbId": "tt37246298"
+    },
+    {
       "id": 1477319,
       "title": "Our Fault: London",
       "releaseDate": "2027-01-22",
@@ -169,6 +181,42 @@
       "studioStr": "Pokeepsie Films / 42",
       "prestige": true,
       "imdbId": "tt36958375"
+    },
+    {
+      "id": 1636155,
+      "title": "Triumph of the Will",
+      "releaseDate": "2027-01-24",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Gabriel Nussbaum",
+      "studioStr": "Bank Street Films / Kaplan Morrison",
+      "prestige": false,
+      "imdbId": "tt39903335"
+    },
+    {
+      "id": 1378736,
+      "title": "The Land of Nod",
+      "releaseDate": "2027-01-24",
+      "poster": "https://image.tmdb.org/t/p/w92/qpurAfwqNZCFPrW8KvcjJZ9LXos.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Kyle Edward Ball",
+      "studioStr": "A24 / SpectreVision",
+      "prestige": true,
+      "imdbId": "tt34346088"
+    },
+    {
+      "id": 1523135,
+      "title": "The Chaperones",
+      "releaseDate": "2027-01-25",
+      "poster": "https://image.tmdb.org/t/p/w92/cerSsamrPF0rlyu835sjCMddd5s.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "India Donaldson",
+      "studioStr": "A24 / Plan B Entertainment",
+      "prestige": true,
+      "imdbId": "tt37898908"
     },
     {
       "id": 1504880,
@@ -351,6 +399,18 @@
       "imdbId": "tt43673873"
     },
     {
+      "id": 1545083,
+      "title": "Bola",
+      "releaseDate": "2027-02-19",
+      "poster": null,
+      "format": "streaming",
+      "reRelease": false,
+      "directorStr": "Idris Elba",
+      "studioStr": "Apple Studios / 22Summers",
+      "prestige": true,
+      "imdbId": "tt39158665"
+    },
+    {
       "id": 1700881,
       "title": "The Ballad from Wednesday to Thursday",
       "releaseDate": "2027-02-24",
@@ -397,6 +457,18 @@
       "studioStr": "Paramount Pictures / HYBE America",
       "prestige": true,
       "imdbId": "tt8992304"
+    },
+    {
+      "id": 1620208,
+      "title": "Tell Me in Secret",
+      "releaseDate": "2027-03-01",
+      "poster": "https://image.tmdb.org/t/p/w92/bsp9ppkfGu71ZYyRLtEAqiskuQV.jpg",
+      "format": "streaming",
+      "reRelease": false,
+      "directorStr": "Denis Rovira",
+      "studioStr": "Amazon MGM Studios / Vaca Films",
+      "prestige": true,
+      "imdbId": null
     },
     {
       "id": 1497464,
@@ -505,18 +577,6 @@
       "studioStr": "CREDEUS / TOHO",
       "prestige": true,
       "imdbId": "tt50585222"
-    },
-    {
-      "id": 1139422,
-      "title": "The Riders",
-      "releaseDate": "2027-03-25",
-      "poster": "https://image.tmdb.org/t/p/w92/uPvni8LDxBnN7CeGavZV1Sp3cxf.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Edward Berger",
-      "studioStr": "Nine Hours / Plan B Entertainment",
-      "prestige": true,
-      "imdbId": "tt9148786"
     },
     {
       "id": 1288438,
@@ -747,18 +807,6 @@
       "imdbId": "tt9198366"
     },
     {
-      "id": 1273739,
-      "title": "The Catch",
-      "releaseDate": "2027-05-21",
-      "poster": "https://image.tmdb.org/t/p/w92/3cbCqA5xmhRJZCg32y8FEql6eKT.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Dave McCary",
-      "studioStr": "Universal Pictures / 21 Laps Entertainment",
-      "prestige": true,
-      "imdbId": "tt32102935"
-    },
-    {
       "id": 1138528,
       "title": "Bad Fairies",
       "releaseDate": "2027-05-21",
@@ -769,6 +817,18 @@
       "studioStr": "Locksmith Animation / Warner Bros. Pictures Animation",
       "prestige": true,
       "imdbId": "tt28018076"
+    },
+    {
+      "id": 1458319,
+      "title": "How to Train Your Dragon 2",
+      "releaseDate": "2027-05-21",
+      "poster": "https://image.tmdb.org/t/p/w92/cCWu39xB8P5SFRCaCxgkzmxy9jE.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Dean DeBlois",
+      "studioStr": "DreamWorks Animation / Marc Platt Productions",
+      "prestige": true,
+      "imdbId": "tt36416299"
     },
     {
       "id": 1417668,
@@ -795,22 +855,10 @@
       "imdbId": "tt38681919"
     },
     {
-      "id": 1458319,
-      "title": "How to Train Your Dragon 2",
-      "releaseDate": "2027-06-11",
-      "poster": "https://image.tmdb.org/t/p/w92/cCWu39xB8P5SFRCaCxgkzmxy9jE.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Dean DeBlois",
-      "studioStr": "DreamWorks Animation / Marc Platt Productions",
-      "prestige": true,
-      "imdbId": "tt36416299"
-    },
-    {
       "id": 911916,
       "title": "Spider-Man: Beyond the Spider-Verse",
       "releaseDate": "2027-06-18",
-      "poster": "https://image.tmdb.org/t/p/w92/p5vmsLS98qZXWzsHt18O1nDFWxQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/jsMslDmt9Epo7Psq1JQph6Wukm3.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Bob Persichetti, Justin K. Thompson",
@@ -987,6 +1035,18 @@
       "imdbId": "tt13655056"
     },
     {
+      "id": 1534061,
+      "title": "The Young People",
+      "releaseDate": "2027-08-20",
+      "poster": "https://image.tmdb.org/t/p/w92/gIUUujid6FA2knncgdLqftBTvCW.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Osgood Perkins",
+      "studioStr": "Phobos / NEON",
+      "prestige": true,
+      "imdbId": "tt38066158"
+    },
+    {
       "id": 1380718,
       "title": "Molepeople",
       "releaseDate": "2027-08-27",
@@ -1074,7 +1134,7 @@
       "id": 1288211,
       "title": "The Great Beyond",
       "releaseDate": "2027-10-01",
-      "poster": null,
+      "poster": "https://image.tmdb.org/t/p/w92/7RCBiUkjiNC0qroMFXsL1OSNFx6.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "J.J. Abrams",
@@ -1302,7 +1362,7 @@
       "id": 1090869,
       "title": "The Lord of the Rings: The Hunt for Gollum",
       "releaseDate": "2027-12-17",
-      "poster": "https://image.tmdb.org/t/p/w92/dZIj0MxV54VLf39RaD4xjzjjLOY.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Andy Serkis",
@@ -1317,7 +1377,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Joe Russo, Anthony Russo",
+      "directorStr": "Anthony Russo, Joe Russo",
       "studioStr": "Marvel Studios / Kevin Feige Productions",
       "prestige": true,
       "imdbId": "tt21361444"
@@ -1383,6 +1443,18 @@
       "imdbId": "tt8483914"
     },
     {
+      "id": 1139422,
+      "title": "The Riders",
+      "releaseDate": "2027-12-30",
+      "poster": "https://image.tmdb.org/t/p/w92/uPvni8LDxBnN7CeGavZV1Sp3cxf.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Edward Berger",
+      "studioStr": "Nine Hours / Plan B Entertainment",
+      "prestige": true,
+      "imdbId": "tt9148786"
+    },
+    {
       "id": 1671441,
       "title": "Hexagram",
       "releaseDate": "2028-01-14",
@@ -1446,7 +1518,7 @@
       "id": 986373,
       "title": "Hollow",
       "releaseDate": "2028-02-11",
-      "poster": "https://image.tmdb.org/t/p/w92/l59zpc1DUkzCuBsjKBnEbFLBzRC.jpg",
+      "poster": null,
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Lindsey Anderson Beer",
@@ -1650,7 +1722,7 @@
       "id": 1467853,
       "title": "Miami Vice '85",
       "releaseDate": "2028-05-19",
-      "poster": "https://image.tmdb.org/t/p/w92/iMj4HaysrLx4VZr7oQLfIAHUxHo.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/rgySkOtj7cbhIwkfm5st7qucA2B.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Joseph Kosinski",
