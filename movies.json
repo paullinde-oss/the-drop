@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T05:01:02.407Z",
-  "count": 170,
+  "generatedAt": "2026-12-16T20:14:14.936Z",
+  "count": 169,
   "movies": [
     {
       "id": 1003596,
       "title": "Avengers: Doomsday",
       "releaseDate": "2026-12-16",
-      "poster": "https://image.tmdb.org/t/p/w92/9qN1HpgEstLfkxKFR1Gnzcpr0Xc.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Joe Russo, Anthony Russo",
@@ -330,7 +330,7 @@
       "id": 1288115,
       "title": "Red, White & Royal Wedding",
       "releaseDate": "2027-02-10",
-      "poster": "https://image.tmdb.org/t/p/w92/jRLb4pFoafQOdtdTehBB5hu5g69.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/hV017fCVKssC4s9OmcABLZpyvWK.jpg",
       "format": "streaming",
       "reRelease": false,
       "directorStr": "Jamie Babbit",
@@ -471,18 +471,6 @@
       "imdbId": "tt8992304"
     },
     {
-      "id": 1620208,
-      "title": "Tell Me in Secret",
-      "releaseDate": "2027-03-01",
-      "poster": "https://image.tmdb.org/t/p/w92/bsp9ppkfGu71ZYyRLtEAqiskuQV.jpg",
-      "format": "streaming",
-      "reRelease": false,
-      "directorStr": "Denis Rovira",
-      "studioStr": "Amazon MGM Studios / Vaca Films",
-      "prestige": true,
-      "imdbId": null
-    },
-    {
       "id": 1497464,
       "title": "Gatto",
       "releaseDate": "2027-03-05",
@@ -543,18 +531,6 @@
       "imdbId": "tt32492552"
     },
     {
-      "id": 1401586,
-      "title": "Sonic the Hedgehog 4",
-      "releaseDate": "2027-03-15",
-      "poster": "https://image.tmdb.org/t/p/w92/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Jeff Fowler",
-      "studioStr": "Paramount Pictures / Original Film",
-      "prestige": true,
-      "imdbId": "tt16744566"
-    },
-    {
       "id": 1085176,
       "title": "Demons",
       "releaseDate": "2027-03-18",
@@ -565,6 +541,18 @@
       "studioStr": "Kristi Films / Ukrainian State Film Agency",
       "prestige": true,
       "imdbId": "tt20149536"
+    },
+    {
+      "id": 1401586,
+      "title": "Sonic the Hedgehog 4",
+      "releaseDate": "2027-03-19",
+      "poster": "https://image.tmdb.org/t/p/w92/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Jeff Fowler",
+      "studioStr": "Paramount Pictures / Original Film",
+      "prestige": true,
+      "imdbId": "tt16744566"
     },
     {
       "id": 458896,
@@ -726,7 +714,7 @@
       "id": 1306322,
       "title": "Spaceballs: The New One",
       "releaseDate": "2027-04-23",
-      "poster": "https://image.tmdb.org/t/p/w92/hpL58seyWxFiqYEA3zAN7CBJ37q.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/xwwWL9qkjeTuxF3CfFtwY5UStIv.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Josh Greenbaum",
@@ -750,7 +738,7 @@
       "id": 1177369,
       "title": "The Legend of Zelda",
       "releaseDate": "2027-04-30",
-      "poster": "https://image.tmdb.org/t/p/w92/obcEXMMrwSRIloR77egWSwOjZM2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/4XuaHHQ5eR9czPZPHcaaUjekx5w.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Wes Ball",
