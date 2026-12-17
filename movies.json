@@ -1,19 +1,7 @@
 {
-  "generatedAt": "2026-12-16T20:14:14.936Z",
-  "count": 169,
+  "generatedAt": "2026-12-17T17:08:08.707Z",
+  "count": 170,
   "movies": [
-    {
-      "id": 1003596,
-      "title": "Avengers: Doomsday",
-      "releaseDate": "2026-12-16",
-      "poster": "https://image.tmdb.org/t/p/w92/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Joe Russo, Anthony Russo",
-      "studioStr": "Marvel Studios / Kevin Feige Productions",
-      "prestige": true,
-      "imdbId": "tt21357150"
-    },
     {
       "id": 1421903,
       "title": "Werwulf",
@@ -85,6 +73,18 @@
       "studioStr": "More Avenue / Neon Heart Productions",
       "prestige": true,
       "imdbId": "tt37370006"
+    },
+    {
+      "id": 1882921,
+      "title": "Mat Franco: Magic Reinvented",
+      "releaseDate": "2027-01-13",
+      "poster": null,
+      "format": "streaming",
+      "reRelease": false,
+      "directorStr": null,
+      "studioStr": "Netflix",
+      "prestige": true,
+      "imdbId": "tt53310307"
     },
     {
       "id": 1440769,
@@ -330,7 +330,7 @@
       "id": 1288115,
       "title": "Red, White & Royal Wedding",
       "releaseDate": "2027-02-10",
-      "poster": "https://image.tmdb.org/t/p/w92/hV017fCVKssC4s9OmcABLZpyvWK.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/jRLb4pFoafQOdtdTehBB5hu5g69.jpg",
       "format": "streaming",
       "reRelease": false,
       "directorStr": "Jamie Babbit",
@@ -363,18 +363,6 @@
       "imdbId": "tt9077514"
     },
     {
-      "id": 1379418,
-      "title": "Retreat",
-      "releaseDate": "2027-02-12",
-      "poster": "https://image.tmdb.org/t/p/w92/j9RCAQwz2NPCt89M9xMCooOYtDJ.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Ted Evans",
-      "studioStr": "The Fold / 104 Films",
-      "prestige": true,
-      "imdbId": "tt8601738"
-    },
-    {
       "id": 1337446,
       "title": "The Last Resort",
       "releaseDate": "2027-02-12",
@@ -385,6 +373,18 @@
       "studioStr": "Vertical / Asia Pacific Films",
       "prestige": true,
       "imdbId": "tt33143737"
+    },
+    {
+      "id": 1379418,
+      "title": "Retreat",
+      "releaseDate": "2027-02-12",
+      "poster": "https://image.tmdb.org/t/p/w92/j9RCAQwz2NPCt89M9xMCooOYtDJ.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Ted Evans",
+      "studioStr": "The Fold / 104 Films",
+      "prestige": true,
+      "imdbId": "tt8601738"
     },
     {
       "id": 1480503,
@@ -447,18 +447,6 @@
       "imdbId": "tt33055902"
     },
     {
-      "id": 1533611,
-      "title": "The Revenge of La Llorona",
-      "releaseDate": "2027-02-26",
-      "poster": "https://image.tmdb.org/t/p/w92/tkfqRt8bmBbZl2LSzJRxB0LK0QT.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Santiago Menghini",
-      "studioStr": "New Line Cinema / Coin Operated",
-      "prestige": true,
-      "imdbId": "tt37897207"
-    },
-    {
       "id": 1517333,
       "title": "K-POP: The Debut",
       "releaseDate": "2027-02-26",
@@ -469,6 +457,18 @@
       "studioStr": "Paramount Pictures / HYBE America",
       "prestige": true,
       "imdbId": "tt8992304"
+    },
+    {
+      "id": 1533611,
+      "title": "The Revenge of La Llorona",
+      "releaseDate": "2027-02-26",
+      "poster": "https://image.tmdb.org/t/p/w92/tkfqRt8bmBbZl2LSzJRxB0LK0QT.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Santiago Menghini",
+      "studioStr": "New Line Cinema / Coin Operated",
+      "prestige": true,
+      "imdbId": "tt37897207"
     },
     {
       "id": 1497464,
@@ -642,7 +642,7 @@
       "id": 1573054,
       "title": "Play House",
       "releaseDate": "2027-04-02",
-      "poster": "https://image.tmdb.org/t/p/w92/xklRbyVyO7itKSfC1jONLvGb4lM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/4pgczEJHnwbVqCiFdvXNk2FBt0F.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Nicolas Curcio",
@@ -714,7 +714,7 @@
       "id": 1306322,
       "title": "Spaceballs: The New One",
       "releaseDate": "2027-04-23",
-      "poster": "https://image.tmdb.org/t/p/w92/xwwWL9qkjeTuxF3CfFtwY5UStIv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/2Aexrr55eKl75kf4SHzx0mYFEli.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Josh Greenbaum",
@@ -834,7 +834,7 @@
       "id": 1417668,
       "title": "Star Wars: Starfighter",
       "releaseDate": "2027-05-28",
-      "poster": "https://image.tmdb.org/t/p/w92/1YgSWj8f6URLs3gcAV1ThmvHMgt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Shawn Levy",
@@ -1117,6 +1117,18 @@
       "studioStr": "Lionsgate / Divide / Conquer",
       "prestige": true,
       "imdbId": "tt32082826"
+    },
+    {
+      "id": 1556874,
+      "title": "The Third Hand",
+      "releaseDate": "2027-09-29",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Michel Hazanavicius",
+      "studioStr": "Les Compagnons du Cinéma / StudioCanal",
+      "prestige": true,
+      "imdbId": "tt38755721"
     },
     {
       "id": 1262687,
