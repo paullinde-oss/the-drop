@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:08:08.707Z",
+  "generatedAt": "2026-12-18T16:42:09.134Z",
   "count": 170,
   "movies": [
     {
@@ -73,18 +73,6 @@
       "studioStr": "More Avenue / Neon Heart Productions",
       "prestige": true,
       "imdbId": "tt37370006"
-    },
-    {
-      "id": 1882921,
-      "title": "Mat Franco: Magic Reinvented",
-      "releaseDate": "2027-01-13",
-      "poster": null,
-      "format": "streaming",
-      "reRelease": false,
-      "directorStr": null,
-      "studioStr": "Netflix",
-      "prestige": true,
-      "imdbId": "tt53310307"
     },
     {
       "id": 1440769,
@@ -306,7 +294,7 @@
       "id": 1340208,
       "title": "Karōshi",
       "releaseDate": "2027-02-05",
-      "poster": "https://image.tmdb.org/t/p/w92/xOwetUoCyca3yYlqZ5rlElgXiTV.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/baF6UbecAxa9bMfaPsqm3GWDeHW.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Takashi Doscher",
@@ -469,6 +457,18 @@
       "studioStr": "New Line Cinema / Coin Operated",
       "prestige": true,
       "imdbId": "tt37897207"
+    },
+    {
+      "id": 1584525,
+      "title": "Blame It on Rome",
+      "releaseDate": "2027-02-26",
+      "poster": "https://image.tmdb.org/t/p/w92/om603Y2irYhgddLaEuKgzUY2taC.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Francesco Carrozzini",
+      "studioStr": "Colorado Film / Nebraska Produccions",
+      "prestige": true,
+      "imdbId": "tt38990922"
     },
     {
       "id": 1497464,
@@ -642,7 +642,7 @@
       "id": 1573054,
       "title": "Play House",
       "releaseDate": "2027-04-02",
-      "poster": "https://image.tmdb.org/t/p/w92/4pgczEJHnwbVqCiFdvXNk2FBt0F.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/fXdWxbQkAP50WBfyjZ1dpfBKXy6.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Nicolas Curcio",
@@ -807,18 +807,6 @@
       "imdbId": "tt9198366"
     },
     {
-      "id": 1138528,
-      "title": "Bad Fairies",
-      "releaseDate": "2027-05-21",
-      "poster": "https://image.tmdb.org/t/p/w92/qv5bf7IXmVHpGE0TpYKA8tD2NFi.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Megan Nicole Dong",
-      "studioStr": "Locksmith Animation / Warner Bros. Pictures Animation",
-      "prestige": true,
-      "imdbId": "tt28018076"
-    },
-    {
       "id": 1458319,
       "title": "How to Train Your Dragon 2",
       "releaseDate": "2027-05-21",
@@ -829,6 +817,18 @@
       "studioStr": "DreamWorks Animation / Marc Platt Productions",
       "prestige": true,
       "imdbId": "tt36416299"
+    },
+    {
+      "id": 1138528,
+      "title": "Bad Fairies",
+      "releaseDate": "2027-05-21",
+      "poster": "https://image.tmdb.org/t/p/w92/qv5bf7IXmVHpGE0TpYKA8tD2NFi.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Megan Nicole Dong",
+      "studioStr": "Locksmith Animation / Warner Bros. Pictures Animation",
+      "prestige": true,
+      "imdbId": "tt28018076"
     },
     {
       "id": 1417668,
@@ -918,7 +918,7 @@
       "id": 1523140,
       "title": "Man of Tomorrow",
       "releaseDate": "2027-07-09",
-      "poster": "https://image.tmdb.org/t/p/w92/YUy9hmpzUbXABAvag8zR9y5dSL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/fHVozzFtGFlD3Lq6aX9moefg26L.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "James Gunn",
@@ -1374,7 +1374,7 @@
       "id": 1090869,
       "title": "The Lord of the Rings: The Hunt for Gollum",
       "releaseDate": "2027-12-17",
-      "poster": "https://image.tmdb.org/t/p/w92/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/xXZdyOcQtCmivHyAY5OOdxDoWAs.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Andy Serkis",
