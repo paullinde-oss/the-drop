@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:42:09.134Z",
+  "generatedAt": "2026-12-19T15:46:10.090Z",
   "count": 170,
   "movies": [
     {
@@ -42,7 +42,7 @@
       "id": 1856989,
       "title": "Venice Kiss",
       "releaseDate": "2027-01-02",
-      "poster": "https://image.tmdb.org/t/p/w92/cTpgroIbzefyt0ustLPeXnFeQZF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/ggiPbDwzpgL8ei7GxBK2sqhpI33.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": null,
@@ -291,18 +291,6 @@
       "imdbId": "tt34512981"
     },
     {
-      "id": 1340208,
-      "title": "Karōshi",
-      "releaseDate": "2027-02-05",
-      "poster": "https://image.tmdb.org/t/p/w92/baF6UbecAxa9bMfaPsqm3GWDeHW.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Takashi Doscher",
-      "studioStr": "87Eleven / Lionsgate",
-      "prestige": true,
-      "imdbId": "tt33295857"
-    },
-    {
       "id": 1466228,
       "title": "The Comeback King",
       "releaseDate": "2027-02-05",
@@ -313,6 +301,18 @@
       "studioStr": "Universal Pictures / Apatow Productions",
       "prestige": true,
       "imdbId": "tt36593129"
+    },
+    {
+      "id": 1340208,
+      "title": "Karōshi",
+      "releaseDate": "2027-02-05",
+      "poster": "https://image.tmdb.org/t/p/w92/baF6UbecAxa9bMfaPsqm3GWDeHW.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Takashi Doscher",
+      "studioStr": "87Eleven / Lionsgate",
+      "prestige": true,
+      "imdbId": "tt33295857"
     },
     {
       "id": 1288115,
@@ -462,8 +462,8 @@
       "id": 1584525,
       "title": "Blame It on Rome",
       "releaseDate": "2027-02-26",
-      "poster": "https://image.tmdb.org/t/p/w92/om603Y2irYhgddLaEuKgzUY2taC.jpg",
-      "format": "theatrical",
+      "poster": null,
+      "format": "digital",
       "reRelease": false,
       "directorStr": "Francesco Carrozzini",
       "studioStr": "Colorado Film / Nebraska Produccions",
@@ -570,7 +570,7 @@
       "id": 1817330,
       "title": "Mashle",
       "releaseDate": "2027-03-19",
-      "poster": "https://image.tmdb.org/t/p/w92/sE6IMJTVHCl59aIAKB7hHls0E7e.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/6SDNodZmoYd2xDnKlzLtrBe8tjg.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Yuichi Fukuda",
@@ -690,7 +690,7 @@
       "id": 1718699,
       "title": "Not Alone",
       "releaseDate": "2027-04-16",
-      "poster": "https://image.tmdb.org/t/p/w92/rcTPOhSlqNd30fdVJPjfc6X6nx1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Eric Guillon, Claire Dodgson, Jonathan del Val",
@@ -1194,7 +1194,7 @@
       "id": 1615938,
       "title": "The Haunting of Hotel Transylvania",
       "releaseDate": "2027-10-08",
-      "poster": "https://image.tmdb.org/t/p/w92/6tZnYPMsRG25A4EdqkuTODNRPMT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/iuMLcyJFhWscYPSF8XplQp2bGJo.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Alan Hawkins, Jennifer Kluska",
@@ -1468,9 +1468,9 @@
     },
     {
       "id": 1671441,
-      "title": "Hexagram",
+      "title": "Untitled Longlegs Film",
       "releaseDate": "2028-01-14",
-      "poster": "https://image.tmdb.org/t/p/w92/skIAtJgGJjgiVQvig5QOK2Kz0F8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/5qfQvRmYCgPXHwmZAWGWgEDVNuZ.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Osgood Perkins",
