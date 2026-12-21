@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T16:02:06.337Z",
-  "count": 172,
+  "generatedAt": "2026-12-21T20:08:09.460Z",
+  "count": 173,
   "movies": [
     {
       "id": 1421903,
       "title": "Werwulf",
       "releaseDate": "2026-12-24",
-      "poster": "https://image.tmdb.org/t/p/w92/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Robert Eggers",
@@ -258,7 +258,7 @@
       "id": 1378746,
       "title": "The Night of Broken Glass",
       "releaseDate": "2027-01-29",
-      "poster": "https://image.tmdb.org/t/p/w92/48rgedy0EC8ysHHltGlwygmuVhL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/fQBxxq4mx5C1tI4wf0Pld8UOOCY.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Stefan Ruzowitzky",
@@ -531,10 +531,22 @@
       "imdbId": "tt43653638"
     },
     {
+      "id": 976976,
+      "title": "Wizards!",
+      "releaseDate": "2027-03-11",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "David Michôd",
+      "studioStr": "Plan B Entertainment / A24",
+      "prestige": true,
+      "imdbId": "tt20255394"
+    },
+    {
       "id": 1297467,
       "title": "The Exorcist: Martyrs",
       "releaseDate": "2027-03-12",
-      "poster": "https://image.tmdb.org/t/p/w92/nituVk6sSSyOk1Q3SWjs5DmefVU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Mike Flanagan",
@@ -1398,7 +1410,7 @@
       "id": 1090869,
       "title": "The Lord of the Rings: The Hunt for Gollum",
       "releaseDate": "2027-12-17",
-      "poster": "https://image.tmdb.org/t/p/w92/xXZdyOcQtCmivHyAY5OOdxDoWAs.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Andy Serkis",
