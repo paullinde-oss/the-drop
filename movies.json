@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T17:55:27.259Z",
+  "generatedAt": "2026-12-23T17:49:32.497Z",
   "count": 174,
   "movies": [
     {
       "id": 1421903,
       "title": "Werwulf",
       "releaseDate": "2026-12-24",
-      "poster": "https://image.tmdb.org/t/p/w92/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Robert Eggers",
@@ -283,7 +283,7 @@
       "title": "Subversion",
       "releaseDate": "2027-02-03",
       "poster": null,
-      "format": "theatrical",
+      "format": "streaming",
       "reRelease": false,
       "directorStr": "Patrick Vollrath",
       "studioStr": "Amazon MGM Studios / di Bonaventura Pictures",
@@ -532,7 +532,7 @@
     },
     {
       "id": 1694218,
-      "title": "Summer Of Fire",
+      "title": "Summer of Fire",
       "releaseDate": "2027-03-10",
       "poster": "https://image.tmdb.org/t/p/w92/9ATlvj7yHgaDqptna0ZX7Xgh5ts.jpg",
       "format": "theatrical",
@@ -565,6 +565,18 @@
       "studioStr": "Red Room Pictures / Morgan Creek Entertainment",
       "prestige": true,
       "imdbId": "tt32492552"
+    },
+    {
+      "id": 1389884,
+      "title": "Judgment Day",
+      "releaseDate": "2027-03-12",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Nicholas Stoller",
+      "studioStr": "Amazon MGM Studios / Stoller Global Solutions",
+      "prestige": true,
+      "imdbId": "tt34673521"
     },
     {
       "id": 1085176,
@@ -726,7 +738,7 @@
       "id": 1718699,
       "title": "Not Alone",
       "releaseDate": "2027-04-16",
-      "poster": "https://image.tmdb.org/t/p/w92/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/rcTPOhSlqNd30fdVJPjfc6X6nx1.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Eric Guillon, Claire Dodgson, Jonathan del Val",
@@ -901,6 +913,18 @@
       "studioStr": "Production I.G / TOHO",
       "prestige": true,
       "imdbId": "tt30476498"
+    },
+    {
+      "id": 1303855,
+      "title": "Possession",
+      "releaseDate": "2027-06-11",
+      "poster": "https://image.tmdb.org/t/p/w92/4Le0CZgOhEDCG4aTzEOB3sNVHAD.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Parker Finn",
+      "studioStr": "Icki Eneo Arlo / Bad Feeling",
+      "prestige": true,
+      "imdbId": "tt32605118"
     },
     {
       "id": 911916,
@@ -1263,18 +1287,6 @@
       "imdbId": "tt22408968"
     },
     {
-      "id": 1489678,
-      "title": "Supermax",
-      "releaseDate": "2027-10-15",
-      "poster": null,
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "David Gordon Green",
-      "studioStr": "Miramax / The Picture Company",
-      "prestige": true,
-      "imdbId": "tt37090816"
-    },
-    {
       "id": 1592452,
       "title": "Paranormal Activity",
       "releaseDate": "2027-10-22",
@@ -1359,18 +1371,6 @@
       "imdbId": "tt12850068"
     },
     {
-      "id": 1616347,
-      "title": "Please",
-      "releaseDate": "2027-11-18",
-      "poster": "https://image.tmdb.org/t/p/w92/umyZQo2bGqjVED6Fgfm7LHSxtUH.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Halina Reijn",
-      "studioStr": "A24 / Man Up Film",
-      "prestige": true,
-      "imdbId": "tt38078084"
-    },
-    {
       "id": 1651461,
       "title": "Untitled Daniels Event Film",
       "releaseDate": "2027-11-19",
@@ -1437,7 +1437,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Anthony Russo, Joe Russo",
+      "directorStr": "Joe Russo, Anthony Russo",
       "studioStr": "Marvel Studios / Kevin Feige Productions",
       "prestige": true,
       "imdbId": "tt21361444"
@@ -1501,18 +1501,6 @@
       "studioStr": "Imagine Entertainment / Amazon MGM Studios",
       "prestige": true,
       "imdbId": "tt8483914"
-    },
-    {
-      "id": 1139422,
-      "title": "The Riders",
-      "releaseDate": "2027-12-30",
-      "poster": "https://image.tmdb.org/t/p/w92/uPvni8LDxBnN7CeGavZV1Sp3cxf.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Edward Berger",
-      "studioStr": "Nine Hours / Plan B Entertainment",
-      "prestige": true,
-      "imdbId": "tt9148786"
     },
     {
       "id": 1671441,
@@ -1825,6 +1813,18 @@
       "studioStr": "Paramount Pictures / TC Productions",
       "prestige": true,
       "imdbId": "tt34385341"
+    },
+    {
+      "id": 1724991,
+      "title": "Untitled 'The Mandela Catalogue' Film",
+      "releaseDate": "2028-06-09",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Alex Kister",
+      "studioStr": "Amblin Entertainment / Paper Street Pictures",
+      "prestige": true,
+      "imdbId": "tt35823575"
     },
     {
       "id": 1413533,
