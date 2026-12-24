@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T17:49:32.497Z",
-  "count": 174,
+  "generatedAt": "2026-12-24T17:34:35.264Z",
+  "count": 176,
   "movies": [
     {
       "id": 1421903,
@@ -186,7 +186,7 @@
       "id": 1378736,
       "title": "The Land of Nod",
       "releaseDate": "2027-01-24",
-      "poster": "https://image.tmdb.org/t/p/w92/qpurAfwqNZCFPrW8KvcjJZ9LXos.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/9GZaJYEnlWYlHnIJkxKTETypYGG.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Kyle Edward Ball",
@@ -279,6 +279,18 @@
       "imdbId": "tt26341409"
     },
     {
+      "id": 1880247,
+      "title": "H. P. V.",
+      "releaseDate": "2027-01-30",
+      "poster": "https://image.tmdb.org/t/p/w92/fQBh7k0QRzWnYlKOYFzHIOpe43i.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Kiah Alexandria Clingman",
+      "studioStr": "KiahCan Productions / Pineapple Cut Pictures",
+      "prestige": true,
+      "imdbId": "tt32064672"
+    },
+    {
       "id": 1473270,
       "title": "Subversion",
       "releaseDate": "2027-02-03",
@@ -351,18 +363,6 @@
       "imdbId": "tt50489195"
     },
     {
-      "id": 1147572,
-      "title": "Narnia: The Magician's Nephew",
-      "releaseDate": "2027-02-12",
-      "poster": "https://image.tmdb.org/t/p/w92/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Greta Gerwig",
-      "studioStr": "Pascal Pictures / C.S. Lewis Company",
-      "prestige": true,
-      "imdbId": "tt9077514"
-    },
-    {
       "id": 1337446,
       "title": "The Last Resort",
       "releaseDate": "2027-02-12",
@@ -373,6 +373,18 @@
       "studioStr": "Vertical / Asia Pacific Films",
       "prestige": true,
       "imdbId": "tt33143737"
+    },
+    {
+      "id": 1147572,
+      "title": "Narnia: The Magician's Nephew",
+      "releaseDate": "2027-02-12",
+      "poster": "https://image.tmdb.org/t/p/w92/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Greta Gerwig",
+      "studioStr": "Pascal Pictures / C.S. Lewis Company",
+      "prestige": true,
+      "imdbId": "tt9077514"
     },
     {
       "id": 1379418,
@@ -471,18 +483,6 @@
       "imdbId": "tt8992304"
     },
     {
-      "id": 1533611,
-      "title": "The Revenge of La Llorona",
-      "releaseDate": "2027-02-26",
-      "poster": "https://image.tmdb.org/t/p/w92/tkfqRt8bmBbZl2LSzJRxB0LK0QT.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Santiago Menghini",
-      "studioStr": "New Line Cinema / Coin Operated",
-      "prestige": true,
-      "imdbId": "tt37897207"
-    },
-    {
       "id": 1584525,
       "title": "Blame It on Rome",
       "releaseDate": "2027-02-26",
@@ -543,18 +543,6 @@
       "imdbId": "tt43653638"
     },
     {
-      "id": 976976,
-      "title": "Wizards!",
-      "releaseDate": "2027-03-11",
-      "poster": null,
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "David Michôd",
-      "studioStr": "Plan B Entertainment / A24",
-      "prestige": true,
-      "imdbId": "tt20255394"
-    },
-    {
       "id": 1297467,
       "title": "The Exorcist: Martyrs",
       "releaseDate": "2027-03-12",
@@ -571,7 +559,7 @@
       "title": "Judgment Day",
       "releaseDate": "2027-03-12",
       "poster": null,
-      "format": "theatrical",
+      "format": "streaming",
       "reRelease": false,
       "directorStr": "Nicholas Stoller",
       "studioStr": "Amazon MGM Studios / Stoller Global Solutions",
@@ -853,6 +841,18 @@
       "studioStr": "Heyday Films / Bosque Ranch Productions",
       "prestige": true,
       "imdbId": "tt9198366"
+    },
+    {
+      "id": 1533611,
+      "title": "The Revenge of La Llorona",
+      "releaseDate": "2027-05-21",
+      "poster": "https://image.tmdb.org/t/p/w92/tkfqRt8bmBbZl2LSzJRxB0LK0QT.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Santiago Menghini",
+      "studioStr": "New Line Cinema / Coin Operated",
+      "prestige": true,
+      "imdbId": "tt37897207"
     },
     {
       "id": 1458319,
@@ -1167,6 +1167,18 @@
       "imdbId": "tt38804736"
     },
     {
+      "id": 1732463,
+      "title": "Nasty",
+      "releaseDate": "2027-09-17",
+      "poster": "https://image.tmdb.org/t/p/w92/eUU0eiA6iLt6TOz0XetHIxkujFD.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Mary Bronstein",
+      "studioStr": "LuckyChap Entertainment / Warner Bros. Clockwork",
+      "prestige": true,
+      "imdbId": "tt43683024"
+    },
+    {
       "id": 1426936,
       "title": "Nico Bravo",
       "releaseDate": "2027-09-24",
@@ -1437,7 +1449,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Joe Russo, Anthony Russo",
+      "directorStr": "Anthony Russo, Joe Russo",
       "studioStr": "Marvel Studios / Kevin Feige Productions",
       "prestige": true,
       "imdbId": "tt21361444"
@@ -1933,6 +1945,18 @@
       "studioStr": "DC Studios / 6th & Idaho Motion Picture Company",
       "prestige": true,
       "imdbId": "tt33549695"
+    },
+    {
+      "id": 1846157,
+      "title": "Untitled M. Night Shyamalan Film",
+      "releaseDate": "2028-09-22",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "M. Night Shyamalan",
+      "studioStr": "Blinding Edge Pictures / Warner Bros. Pictures",
+      "prestige": true,
+      "imdbId": "tt22525332"
     },
     {
       "id": 1719306,
