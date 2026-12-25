@@ -1,19 +1,7 @@
 {
-  "generatedAt": "2026-12-24T17:34:35.264Z",
+  "generatedAt": "2026-12-25T17:31:57.846Z",
   "count": 176,
   "movies": [
-    {
-      "id": 1421903,
-      "title": "Werwulf",
-      "releaseDate": "2026-12-24",
-      "poster": "https://image.tmdb.org/t/p/w92/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Robert Eggers",
-      "studioStr": "Working Title / Maiden Voyage Pictures",
-      "prestige": true,
-      "imdbId": "tt35514120"
-    },
     {
       "id": 1621673,
       "title": "Sukiyaki",
@@ -486,7 +474,7 @@
       "id": 1584525,
       "title": "Blame It on Rome",
       "releaseDate": "2027-02-26",
-      "poster": null,
+      "poster": "https://image.tmdb.org/t/p/w92/h2zsxdhSPkjLhyCboVkcHXfBHHt.jpg",
       "format": "digital",
       "reRelease": false,
       "directorStr": "Francesco Carrozzini",
@@ -582,7 +570,7 @@
       "id": 1401586,
       "title": "Sonic the Hedgehog 4",
       "releaseDate": "2027-03-19",
-      "poster": "https://image.tmdb.org/t/p/w92/6YdRrbMRRiyEFYM4Nq6J6nYOGlA.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Jeff Fowler",
@@ -594,7 +582,7 @@
       "id": 458896,
       "title": "The Nightingale",
       "releaseDate": "2027-03-19",
-      "poster": "https://image.tmdb.org/t/p/w92/b6CN8AAjev9ud7z9DXCKk0ipAsm.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/riRTpweWJjbeTjxHxnwFUBRQUp7.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Michael Morris",
@@ -757,6 +745,18 @@
       "studioStr": "Brooksfilms / Imagine Entertainment",
       "prestige": true,
       "imdbId": "tt32659463"
+    },
+    {
+      "id": 1725505,
+      "title": "Samurai Hustle: Full Throttle",
+      "releaseDate": "2027-04-23",
+      "poster": "https://image.tmdb.org/t/p/w92/pTH2LnMnx3MPme44ZbEKSbXM0s4.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Katsuhide Motoki",
+      "studioStr": "Shochiku Studio / Shochiku",
+      "prestige": true,
+      "imdbId": null
     },
     {
       "id": 1436369,
@@ -1449,7 +1449,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Anthony Russo, Joe Russo",
+      "directorStr": "Joe Russo, Anthony Russo",
       "studioStr": "Marvel Studios / Kevin Feige Productions",
       "prestige": true,
       "imdbId": "tt21361444"
