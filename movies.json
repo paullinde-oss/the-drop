@@ -1,19 +1,7 @@
 {
-  "generatedAt": "2026-12-25T17:31:57.846Z",
+  "generatedAt": "2026-12-26T16:48:32.701Z",
   "count": 176,
   "movies": [
-    {
-      "id": 1621673,
-      "title": "Sukiyaki",
-      "releaseDate": "2026-12-25",
-      "poster": "https://image.tmdb.org/t/p/w92/75A08il8gi8ToPCEAFqWdCwoZ1.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Takahisa Zeze",
-      "studioStr": "TOHO / AX-ON",
-      "prestige": true,
-      "imdbId": "tt44939485"
-    },
     {
       "id": 1619903,
       "title": "The Unicorn That Said No",
@@ -474,7 +462,7 @@
       "id": 1584525,
       "title": "Blame It on Rome",
       "releaseDate": "2027-02-26",
-      "poster": "https://image.tmdb.org/t/p/w92/h2zsxdhSPkjLhyCboVkcHXfBHHt.jpg",
+      "poster": null,
       "format": "digital",
       "reRelease": false,
       "directorStr": "Francesco Carrozzini",
@@ -877,6 +865,18 @@
       "studioStr": "Locksmith Animation / Warner Bros. Pictures Animation",
       "prestige": true,
       "imdbId": "tt28018076"
+    },
+    {
+      "id": 1051002,
+      "title": "Greyhound 2",
+      "releaseDate": "2027-05-27",
+      "poster": null,
+      "format": "digital",
+      "reRelease": false,
+      "directorStr": "Aaron Schneider",
+      "studioStr": "Playtone",
+      "prestige": false,
+      "imdbId": "tt36674352"
     },
     {
       "id": 1417668,
@@ -1720,7 +1720,7 @@
     },
     {
       "id": 1681263,
-      "title": "Untitled Donkey Kong Film",
+      "title": "Donkey Kong",
       "releaseDate": "2028-04-12",
       "poster": null,
       "format": "theatrical",
