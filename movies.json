@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:48:32.701Z",
+  "generatedAt": "2026-12-27T17:18:19.831Z",
   "count": 176,
   "movies": [
     {
@@ -423,18 +423,6 @@
       "imdbId": "tt43548253"
     },
     {
-      "id": 1341341,
-      "title": "4 Kids Walk Into a Bank",
-      "releaseDate": "2027-02-25",
-      "poster": "https://image.tmdb.org/t/p/w92/lQXsh3LCs7NjLPMCkWvI0xV4r0I.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Frankie Shaw",
-      "studioStr": "Picturestart / Point Grey Pictures",
-      "prestige": true,
-      "imdbId": "tt13071984"
-    },
-    {
       "id": 1323717,
       "title": "Confessions of a Brazilian Call Girl 2",
       "releaseDate": "2027-02-25",
@@ -462,7 +450,7 @@
       "id": 1584525,
       "title": "Blame It on Rome",
       "releaseDate": "2027-02-26",
-      "poster": null,
+      "poster": "https://image.tmdb.org/t/p/w92/gSPWDLUCNQQdX022EVqia6dvnGb.jpg",
       "format": "digital",
       "reRelease": false,
       "directorStr": "Francesco Carrozzini",
@@ -541,6 +529,18 @@
       "studioStr": "Amazon MGM Studios / Stoller Global Solutions",
       "prestige": true,
       "imdbId": "tt34673521"
+    },
+    {
+      "id": 1341341,
+      "title": "4 Kids Walk Into a Bank",
+      "releaseDate": "2027-03-18",
+      "poster": "https://image.tmdb.org/t/p/w92/lQXsh3LCs7NjLPMCkWvI0xV4r0I.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Frankie Shaw",
+      "studioStr": "Picturestart / Point Grey Pictures",
+      "prestige": true,
+      "imdbId": "tt13071984"
     },
     {
       "id": 1085176,
@@ -796,7 +796,7 @@
     },
     {
       "id": 1540936,
-      "title": "Anything but Ghosts",
+      "title": "Anything But Ghosts",
       "releaseDate": "2027-05-07",
       "poster": "https://image.tmdb.org/t/p/w92/ill90rr3SaA27xZBwHvFLeLMzSa.jpg",
       "format": "theatrical",
@@ -865,18 +865,6 @@
       "studioStr": "Locksmith Animation / Warner Bros. Pictures Animation",
       "prestige": true,
       "imdbId": "tt28018076"
-    },
-    {
-      "id": 1051002,
-      "title": "Greyhound 2",
-      "releaseDate": "2027-05-27",
-      "poster": null,
-      "format": "digital",
-      "reRelease": false,
-      "directorStr": "Aaron Schneider",
-      "studioStr": "Playtone",
-      "prestige": false,
-      "imdbId": "tt36674352"
     },
     {
       "id": 1417668,
@@ -1297,6 +1285,18 @@
       "studioStr": "Universal Pictures / Radio Silence",
       "prestige": true,
       "imdbId": "tt22408968"
+    },
+    {
+      "id": 1489678,
+      "title": "Supermax",
+      "releaseDate": "2027-10-15",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "David Gordon Green",
+      "studioStr": "Miramax / The Picture Company",
+      "prestige": true,
+      "imdbId": "tt37090816"
     },
     {
       "id": 1592452,
