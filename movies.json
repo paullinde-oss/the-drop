@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:18:19.831Z",
+  "generatedAt": "2026-12-28T21:22:36.762Z",
   "count": 176,
   "movies": [
     {
@@ -255,18 +255,6 @@
       "imdbId": "tt26341409"
     },
     {
-      "id": 1880247,
-      "title": "H. P. V.",
-      "releaseDate": "2027-01-30",
-      "poster": "https://image.tmdb.org/t/p/w92/fQBh7k0QRzWnYlKOYFzHIOpe43i.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Kiah Alexandria Clingman",
-      "studioStr": "KiahCan Productions / Pineapple Cut Pictures",
-      "prestige": true,
-      "imdbId": "tt32064672"
-    },
-    {
       "id": 1473270,
       "title": "Subversion",
       "releaseDate": "2027-02-03",
@@ -510,7 +498,7 @@
       "id": 1297467,
       "title": "The Exorcist: Martyrs",
       "releaseDate": "2027-03-12",
-      "poster": "https://image.tmdb.org/t/p/w92/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/i3kvS445sWWIhuxgXywPuUcsoP0.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Mike Flanagan",
@@ -598,7 +586,7 @@
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Grant Sputore",
-      "studioStr": "Legendary Pictures",
+      "studioStr": "Legendary Pictures / Advanced Audiovisual Productions",
       "prestige": true,
       "imdbId": "tt32561550"
     },
@@ -1167,6 +1155,18 @@
       "imdbId": "tt43683024"
     },
     {
+      "id": 1629795,
+      "title": "Blasphemous",
+      "releaseDate": "2027-09-23",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Luke Piotrowski",
+      "studioStr": "Seven Bucks Productions / Thunder Road",
+      "prestige": false,
+      "imdbId": "tt39675554"
+    },
+    {
       "id": 1426936,
       "title": "Nico Bravo",
       "releaseDate": "2027-09-24",
@@ -1386,7 +1386,7 @@
       "id": 1651461,
       "title": "Untitled Daniels Event Film",
       "releaseDate": "2027-11-19",
-      "poster": null,
+      "poster": "https://image.tmdb.org/t/p/w92/kOVPN4bNcZenfVHeluMhWjfko3F.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Daniel Kwan, Daniel Scheinert",
@@ -1449,7 +1449,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Joe Russo, Anthony Russo",
+      "directorStr": "Anthony Russo, Joe Russo",
       "studioStr": "Marvel Studios / Kevin Feige Productions",
       "prestige": true,
       "imdbId": "tt21361444"
