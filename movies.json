@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T21:22:36.762Z",
-  "count": 176,
+  "generatedAt": "2026-12-29T18:32:23.985Z",
+  "count": 173,
   "movies": [
     {
       "id": 1619903,
@@ -114,7 +114,7 @@
       "id": 701244,
       "title": "The Take",
       "releaseDate": "2027-01-15",
-      "poster": "https://image.tmdb.org/t/p/w92/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/qIFVyNGvIvzWePQcUBZI4386wxy.jpg",
       "format": "digital",
       "reRelease": false,
       "directorStr": "Fernando Meirelles",
@@ -231,30 +231,6 @@
       "imdbId": null
     },
     {
-      "id": 1378746,
-      "title": "The Night of Broken Glass",
-      "releaseDate": "2027-01-29",
-      "poster": "https://image.tmdb.org/t/p/w92/fQBxxq4mx5C1tI4wf0Pld8UOOCY.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Stefan Ruzowitzky",
-      "studioStr": "Benaroya Pictures / Dor Film",
-      "prestige": false,
-      "imdbId": "tt8382400"
-    },
-    {
-      "id": 1075981,
-      "title": "Visitation",
-      "releaseDate": "2027-01-29",
-      "poster": "https://image.tmdb.org/t/p/w92/g8rTLIm36lKW47zc8WKijA4XcQG.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Nicolas Pesce",
-      "studioStr": "Rumble Films / Keeper Pictures",
-      "prestige": true,
-      "imdbId": "tt26341409"
-    },
-    {
       "id": 1473270,
       "title": "Subversion",
       "releaseDate": "2027-02-03",
@@ -325,18 +301,6 @@
       "studioStr": "TOHO",
       "prestige": true,
       "imdbId": "tt50489195"
-    },
-    {
-      "id": 1337446,
-      "title": "The Last Resort",
-      "releaseDate": "2027-02-12",
-      "poster": null,
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Donald Petrie",
-      "studioStr": "Vertical / Asia Pacific Films",
-      "prestige": true,
-      "imdbId": "tt33143737"
     },
     {
       "id": 1147572,
@@ -558,7 +522,7 @@
       "id": 458896,
       "title": "The Nightingale",
       "releaseDate": "2027-03-19",
-      "poster": "https://image.tmdb.org/t/p/w92/riRTpweWJjbeTjxHxnwFUBRQUp7.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/b6CN8AAjev9ud7z9DXCKk0ipAsm.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Michael Morris",
@@ -930,7 +894,7 @@
       "id": 1548004,
       "title": "The Summer I Turned Pretty: The Movie",
       "releaseDate": "2027-06-30",
-      "poster": "https://image.tmdb.org/t/p/w92/jw2Ip6BjS3Tbj51mftx8ZiRtpBy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/kqqlm0kTD1a8vSqiZRmBngk5gW8.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Jenny Han",
@@ -1449,7 +1413,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Anthony Russo, Joe Russo",
+      "directorStr": "Joe Russo, Anthony Russo, Martin Scorsese",
       "studioStr": "Marvel Studios / Kevin Feige Productions",
       "prestige": true,
       "imdbId": "tt21361444"
