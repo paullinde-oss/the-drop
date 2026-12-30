@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:32:23.985Z",
+  "generatedAt": "2026-12-30T18:16:56.880Z",
   "count": 173,
   "movies": [
     {
@@ -1413,7 +1413,7 @@
       "poster": "https://image.tmdb.org/t/p/w92/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "format": "theatrical",
       "reRelease": false,
-      "directorStr": "Joe Russo, Anthony Russo, Martin Scorsese",
+      "directorStr": "Joe Russo, Anthony Russo",
       "studioStr": "Marvel Studios / Kevin Feige Productions",
       "prestige": true,
       "imdbId": "tt21361444"
