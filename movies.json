@@ -1,19 +1,7 @@
 {
-  "generatedAt": "2026-12-30T18:16:56.880Z",
-  "count": 173,
+  "generatedAt": "2026-12-31T18:25:44.701Z",
+  "count": 172,
   "movies": [
-    {
-      "id": 1619903,
-      "title": "The Unicorn That Said No",
-      "releaseDate": "2027-01-01",
-      "poster": "https://image.tmdb.org/t/p/w92/ysqRP2qoTQ7LPnvXicdNqK9zP56.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Marc-Uwe Kling",
-      "studioStr": "Studio Soi / X Filme Creative Pool",
-      "prestige": true,
-      "imdbId": "tt43686286"
-    },
     {
       "id": 1856989,
       "title": "Venice Kiss",
@@ -217,18 +205,6 @@
       "studioStr": "Hideout Pictures / Domain Entertainment",
       "prestige": true,
       "imdbId": "tt35606013"
-    },
-    {
-      "id": 1707078,
-      "title": "The Confidant",
-      "releaseDate": "2027-01-29",
-      "poster": "https://image.tmdb.org/t/p/w92/gemvJWkMRl1S41SGjK57Z2Tppqn.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Daniel Calparsoro",
-      "studioStr": "Bowfinger / Esto También Pasará",
-      "prestige": true,
-      "imdbId": null
     },
     {
       "id": 1473270,
@@ -661,6 +637,18 @@
       "studioStr": "Illumination / Universal Pictures",
       "prestige": true,
       "imdbId": "tt43609247"
+    },
+    {
+      "id": 1517860,
+      "title": "Hotel Hotel Hotel Hotel",
+      "releaseDate": "2027-04-16",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Michael Shanks",
+      "studioStr": "Hyperobject Industries / Princess Pictures",
+      "prestige": true,
+      "imdbId": "tt16419142"
     },
     {
       "id": 1437882,
@@ -1455,6 +1443,18 @@
       "imdbId": "tt39570048"
     },
     {
+      "id": 1893967,
+      "title": "Avengers:dark tomorrow(roblox)",
+      "releaseDate": "2027-12-24",
+      "poster": "https://image.tmdb.org/t/p/w92/ee4wst4jkOVUeunH9Gm6yHD2jIU.jpg",
+      "format": "digital",
+      "reRelease": false,
+      "directorStr": "Rulex keller, Benja",
+      "studioStr": "BRK CENTURY / Marvel Studios",
+      "prestige": true,
+      "imdbId": null
+    },
+    {
       "id": 1380575,
       "title": "A Sprinkle of History",
       "releaseDate": "2027-12-24",
@@ -1681,18 +1681,6 @@
       "studioStr": "Apple Corps / Neal Street Productions",
       "prestige": true,
       "imdbId": "tt31419912"
-    },
-    {
-      "id": 1681263,
-      "title": "Donkey Kong",
-      "releaseDate": "2028-04-12",
-      "poster": null,
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": null,
-      "studioStr": "Nintendo / Universal Pictures",
-      "prestige": true,
-      "imdbId": null
     },
     {
       "id": 1293690,
