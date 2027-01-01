@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T18:25:44.701Z",
-  "count": 172,
+  "generatedAt": "2027-01-01T18:45:09.334Z",
+  "count": 173,
   "movies": [
     {
       "id": 1856989,
@@ -135,6 +135,18 @@
       "imdbId": "tt36958375"
     },
     {
+      "id": 1115030,
+      "title": "Animal Friends",
+      "releaseDate": "2027-01-22",
+      "poster": "https://image.tmdb.org/t/p/w92/AfJldsj8a42yeg9Ued3MdgbfWnC.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Peter Atencio",
+      "studioStr": "Legendary Pictures / Maximum Effort",
+      "prestige": true,
+      "imdbId": "tt16911616"
+    },
+    {
       "id": 1636155,
       "title": "Triumph of the Will",
       "releaseDate": "2027-01-24",
@@ -150,7 +162,7 @@
       "id": 1378736,
       "title": "The Land of Nod",
       "releaseDate": "2027-01-24",
-      "poster": "https://image.tmdb.org/t/p/w92/9GZaJYEnlWYlHnIJkxKTETypYGG.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/qpurAfwqNZCFPrW8KvcjJZ9LXos.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Kyle Edward Ball",
@@ -171,33 +183,9 @@
       "imdbId": "tt37898908"
     },
     {
-      "id": 1504880,
-      "title": "Wind of Change",
-      "releaseDate": "2027-01-28",
-      "poster": "https://image.tmdb.org/t/p/w92/qqdsyNxwFr5OCvTZ0PFAjzT3quH.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Alex Ranarivelo",
-      "studioStr": "ESX Entertainment / FOX Entertainment",
-      "prestige": true,
-      "imdbId": "tt37458298"
-    },
-    {
-      "id": 1442761,
-      "title": "Slayground",
-      "releaseDate": "2027-01-29",
-      "poster": "https://image.tmdb.org/t/p/w92/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "Jeremy Saulnier",
-      "studioStr": "A24 / Niteowl Films",
-      "prestige": true,
-      "imdbId": "tt37360759"
-    },
-    {
       "id": 1425472,
       "title": "The Rescue",
-      "releaseDate": "2027-01-29",
+      "releaseDate": "2027-01-28",
       "poster": "https://image.tmdb.org/t/p/w92/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
       "format": "theatrical",
       "reRelease": false,
@@ -217,18 +205,6 @@
       "studioStr": "Amazon MGM Studios / di Bonaventura Pictures",
       "prestige": true,
       "imdbId": "tt24852292"
-    },
-    {
-      "id": 1384758,
-      "title": "Ice Age: Boiling Point",
-      "releaseDate": "2027-02-05",
-      "poster": "https://image.tmdb.org/t/p/w92/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
-      "format": "theatrical",
-      "reRelease": false,
-      "directorStr": "John Donkin",
-      "studioStr": "20th Century Animation",
-      "prestige": true,
-      "imdbId": "tt34512981"
     },
     {
       "id": 1466228,
@@ -390,7 +366,7 @@
       "id": 1497464,
       "title": "Gatto",
       "releaseDate": "2027-03-05",
-      "poster": "https://image.tmdb.org/t/p/w92/jNDWZ8hV7LHATIhaA3pDV5iWWcZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w92/sPxU3gfl4p5LJula9G9Ap0K0ESc.jpg",
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Enrico Casarosa",
@@ -469,6 +445,18 @@
       "studioStr": "Picturestart / Point Grey Pictures",
       "prestige": true,
       "imdbId": "tt13071984"
+    },
+    {
+      "id": 1118424,
+      "title": "Control",
+      "releaseDate": "2027-03-18",
+      "poster": null,
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "Robert Schwentke",
+      "studioStr": "The Picture Company / StudioCanal",
+      "prestige": true,
+      "imdbId": "tt27613707"
     },
     {
       "id": 1085176,
@@ -625,6 +613,18 @@
       "studioStr": "Almost Friday Media / Paramount Primal",
       "prestige": true,
       "imdbId": "tt43677673"
+    },
+    {
+      "id": 1658222,
+      "title": "City Hunter 2",
+      "releaseDate": "2027-04-10",
+      "poster": "https://image.tmdb.org/t/p/w92/xGrvDpZ23VtZuCUFfo6Xcvpltkr.jpg",
+      "format": "digital",
+      "reRelease": false,
+      "directorStr": "Keiichiro Shiraki",
+      "studioStr": "Horipro / Film Makers",
+      "prestige": true,
+      "imdbId": "tt41094306"
     },
     {
       "id": 1718699,
@@ -1338,7 +1338,7 @@
       "id": 1651461,
       "title": "Untitled Daniels Event Film",
       "releaseDate": "2027-11-19",
-      "poster": "https://image.tmdb.org/t/p/w92/kOVPN4bNcZenfVHeluMhWjfko3F.jpg",
+      "poster": null,
       "format": "theatrical",
       "reRelease": false,
       "directorStr": "Daniel Kwan, Daniel Scheinert",
@@ -2065,6 +2065,18 @@
       "studioStr": "20th Century Studios / Lightstorm Entertainment",
       "prestige": true,
       "imdbId": "tt3095356"
+    },
+    {
+      "id": 393209,
+      "title": "Avatar 5",
+      "releaseDate": "2031-12-19",
+      "poster": "https://image.tmdb.org/t/p/w92/rtmmvqkIC5zDMEd638Es2woxbz8.jpg",
+      "format": "theatrical",
+      "reRelease": false,
+      "directorStr": "James Cameron",
+      "studioStr": "Lightstorm Entertainment / 20th Century Studios",
+      "prestige": true,
+      "imdbId": "tt5637536"
     }
   ]
 }
